@@ -10,13 +10,16 @@ Each font is a modified version in the sense of the SIL Open Font License 1.1.  
 * `DSIG` removed (the signature cannot survive a change).
 
 ## The pear and the apple (`scripts/fruit.py`, family and compatibility set)
-Two glyphs drawn by pearOS (BSD-2-Clause, no upstream and no Apple outline used) are added to every Bucharest font, static and variable, upright and italic:
-* **U+E9EA, the pear**: the symbol of pearOS, typed with Option-Shift-K on our keyboard layouts (`HIToolbox/keylayout`).
-* **U+F8FF, an apple**: documents made on a Mac use this private code point for Apple's logo, so it must not be empty.  Ours is the fruit, a plain apple with a stem, a leaf and no
-  bite.  It is **not** Apple's logo, which is Apple's trademark.  (Nunito, the source of Bucharest Rounded, had a glyph of its own at U+F8FF: the code point now shows our apple.)
+Two glyphs added by pearOS (no upstream and no Apple outline used) to every Bucharest font, static and variable, upright and italic:
+* **U+E9EA, the pear**: the **pearOS logo** (leaf, and the pear with its cut), the owner's own artwork, typed with Option-Shift-K on our keyboard layouts
+  (`HIToolbox/keylayout`).  The outline is the path of `artwork/pear-logo.svg`, only scaled (as high as the apple) and centred: **the same silhouette in every weight and
+  family**, no emboldening, no optical adjustment.  It is slanted only where the italic font slants its other symbols (Bucharest UI, UI Display, Universal and Rounded; not Mono, not Serif).
+* **U+F8FF, an apple**: documents made on a Mac use this private code point for Apple's logo, so it must not be empty.  Ours is the fruit, a plain apple with a stem, a leaf
+  and no bite.  It is **not** Apple's logo, which is Apple's trademark.  (Nunito, the source of Bucharest Rounded, had a glyph of its own at U+F8FF: the code point now shows
+  our apple.)
 
-The stem, leaf and body get heavier with the weight (`gvar` deltas in the variable files), italics are slanted by the italic angle, the advance is 0.7 em (0.6 em in the monospace
-fonts).  `LastResort.otf` is not changed.
+The apple's stem, leaf and body get heavier with the weight (`gvar` deltas in the variable files), its italics are slanted by the italic angle.  The advance of both is 0.7 em
+(0.6 em in the monospace fonts).  `LastResort.otf` is not changed.
 
 U+E9EA was chosen because nothing we know of uses it: it is outside Apple's corporate private range (U+F860-U+F8FF, Unicode's `CORPCHAR.TXT`), outside plane 16 (SF Symbols), mapped by
 none of the upstream fonts, by no font of macOS (checked on every CI run, `tests/ctpear.c scan`) and by none of Apple's keyboard layouts.

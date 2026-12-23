@@ -42,7 +42,8 @@ for fam_row in B.FAMILIES:
         cmap = f.getBestCmap()
         for code in (fruit.PEAR, fruit.APPLE):
             gn = cmap.get(code)
-            if gn != 'uni%04X.pearos' % code or f['glyf'][gn].numberOfContours != 3: errs.append('U+%04X is not our glyph: %r' % (code, gn))
+            contours = 2 if code == fruit.PEAR else 3          # the logo: leaf and pear; the apple: body, stem, leaf
+            if gn != 'uni%04X.pearos' % code or f['glyf'][gn].numberOfContours != contours: errs.append('U+%04X is not our glyph: %r' % (code, gn))
         for i in (0, 13, 14):
             if not g(i): errs.append('name id %d missing' % i)
         style = g(17)

@@ -24,7 +24,7 @@ sh tests/coretext.sh ROOT/System/Library/Fonts ROOT/Library/Fonts     # on macOS
 `CHANGES.md`; `PROVENANCE.md`.
 
 ## The pear and the apple
-Every Bucharest font has a pear at **U+E9EA** (Option-Shift-K on our keyboard layouts) and a plain apple (not Apple's logo) at **U+F8FF**: `CHANGES.md`.  `tests/ctpear.c` checks them
+Every Bucharest font has the pearOS logo, a pear, at **U+E9EA** (Option-Shift-K on our keyboard layouts) and a plain apple (not Apple's logo) at **U+F8FF**: `CHANGES.md`.  `tests/ctpear.c` checks them
 through Apple's CoreText and renders them.
 
 ## Rules
