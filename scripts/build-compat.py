@@ -12,6 +12,7 @@ from fontTools.ttLib.tables._f_v_a_r import NamedInstance
 from fontTools.varLib import instancer
 import bucharest as B
 import build_bucharest
+import fruit
 
 # weight word of a PostScript name -> wght value (the CSS / OpenType scale, which SF, New York and our upstreams all use)
 WEIGHTS = {'Ultrathin': 1, 'Ultralight': 100, 'UltraLight': 100, 'Thin': 200, 'Light': 300, 'Regular': 400, 'Medium': 500, 'Semibold': 600, 'Demibold': 600, 'Bold': 700, 'Heavy': 800, 'Black': 900}
@@ -126,6 +127,7 @@ def variable(path, family, metrics, prefix, wanted):
         inst.subfamilyNameID = nm.addName(ps[len(prefix):], platforms=((3, 1, 0x409),), minNameID=255)
         inst.postscriptNameID = nm.addName(ps, platforms=((3, 1, 0x409),), minNameID=255)
         fvar.instances.append(inst)
+    fruit.add_fruits(f)
     B.apply_metrics(f, metrics)
     return f
 

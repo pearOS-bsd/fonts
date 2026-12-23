@@ -23,6 +23,10 @@ sh tests/coretext.sh ROOT/System/Library/Fonts ROOT/Library/Fonts     # on macOS
 `tests/ctprobe.c` prints what CoreText answers for Apple's font names (run it on the Mac and on pearOS and compare).  `ALIASES.md`: which name reaches which font; `METRICS.md`;
 `CHANGES.md`; `PROVENANCE.md`.
 
+## The pear and the apple
+Every Bucharest font has a pear at **U+E9EA** (Option-Shift-K on our keyboard layouts) and a plain apple (not Apple's logo) at **U+F8FF**: `CHANGES.md`.  `tests/ctpear.c` checks them
+through Apple's CoreText and renders them.
+
 ## Rules
 * Every font file keeps its upstream copyright notice and the OFL text (`OFL.txt` in its folder). The OFL lets us modify and rename; it forbids selling the font on its own and forbids using a *Reserved Font Name* of the upstream for a modified version. **Check every upstream's reserved names before renaming** and write the answer into `PROVENANCE.md`.
 * The rename changes the `name` table (family, subfamily, full name, PostScript name, unique id, typographic family) and nothing else of the design at first. Later changes (metrics, glyph tweaks) are ours and go in `CHANGES.md`.

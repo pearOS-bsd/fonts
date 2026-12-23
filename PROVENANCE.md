@@ -14,5 +14,7 @@ Reserved Font Names were read from the copyright lines of each `OFL.txt` and of 
 | Bucharest Universal (+ Arabic, Hebrew, Thai, Devanagari) | Noto Sans (notofonts) | 2.015, Arabic 2.013, Hebrew 3.001, Thai 2.002, Devanagari 2.007 | none | Noto is a trademark of Google |
 | (LastResort.otf) | Last Resort High-Efficiency (unicode-org/last-resort-font) | 18.000 | none | none |
 
+The glyphs at U+E9EA and U+F8FF are pearOS's own drawings (`scripts/fruit.py`, BSD-2-Clause).
+
 `apple-faces.tsv` holds identifiers only (file names, PostScript, family and style names, the `wght` value and axis ranges) as macOS 26.7.2 reports them through public CoreText API
 (`tools/mac-faces.sh`).  No Apple glyph, table or file is in this repository.
