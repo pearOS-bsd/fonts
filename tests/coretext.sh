@@ -9,6 +9,11 @@ test "$(cut -f2 "$T/family.tsv" | sort -u | wc -l)" -eq "$(ls "$FAMILY"/*.ttf | 
 # the files the set covers, without the faces the set does not provide on purpose (other scripts of SFIndia, the Watch faces of ThonburiUI)
 awk -F'\t' '$1=="face"{print $2"\t"$3}' "$D/apple-faces.tsv" | grep -v -E '^SFIndia\.ttc	\.SF(Bangla|Gujarati|Gurmukhi|Kannada|Malayalam|Odia|Oriya|Tamil|Telugu|Sinhala)|^ThonburiUI\.ttc	\.ThonburiUIWatch' | sort -u > "$T/want"
 missing=$(comm -23 "$T/want" "$T/have")
+cc -O2 -o "$T/ctpear" "$D/tests/ctpear.c" -framework CoreText -framework CoreGraphics -framework CoreFoundation
+"$T/ctpear" scan                                            # the code point of the pear is free in every font of this Mac
+"$T/ctpear" check "$FAMILY"/*.ttf
+(cd "$COMPAT" && find . -type f \( -name '*.ttf' -o -name '*.ttc' \) -print0 | xargs -0 "$T/ctpear" check)
+if [ -n "${RENDER:-}" ]; then "$T/ctpear" render "$RENDER" "$FAMILY"; fi
 rm -rf "$T"
 if [ -n "$missing" ]; then echo "faces CoreText does not find:"; echo "$missing"; exit 1; fi
 echo "CoreText finds every face"
