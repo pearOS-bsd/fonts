@@ -13,7 +13,10 @@ def upstream_version(f):
     return m.group(1) if m else '0'
 
 
-def finish(f, fam, psp, style, src, note, out):
+def finish(f, key, fam, psp, style, src, note, out):
+    if key in B.METRICS:
+        B.apply_metrics(f, B.METRICS[key])
+        note += '; line metrics set to the measured values of the Mac counterpart (METRICS.md)'
     apply_note = 'Renamed %s by pearOS (%s): name table rewritten from %s%s; Reserved Font Names of the upstream are not used.' % (fam, B.VERSION, src, note)
     B.apply_names(f, B.names_for(fam, psp, style, upstream_version(f)), apply_note)
     if 'DSIG' in f: del f['DSIG']          # the signature no longer matches
@@ -42,7 +45,7 @@ def build(outdir, keys):
         if key == 'rounded':
             for var, it in (('Nunito[wght].ttf', False), ('Nunito-Italic[wght].ttf', True)):
                 for wname, wght in B.NUNITO_WEIGHTS:
-                    f = TTFont(os.path.join(d, var), recalcTimestamp=False)
+                    f = TTFont(os.path.join(d, var), recalcTimestamp=False, recalcBBoxes=False)
                     f = instancer.instantiateVariableFont(f, {'wght': wght}, inplace=False)
                     for t in ('STAT', 'fvar', 'avar', 'gvar', 'HVAR', 'MVAR'):
                         if t in f: del f[t]
@@ -50,7 +53,7 @@ def build(outdir, keys):
                     style = style or 'Regular'
                     set_ribbi(f, style)
                     out = os.path.join(outdir, '%s-%s.ttf' % (psp, style.replace(' ', '')))
-                    finish(f, fam, psp, style, 'Nunito (variable font cut at wght=%d)' % wght, '; weight instance cut with fontTools instancer', out); n += 1
+                    finish(f, key, fam, psp, style, 'Nunito (variable font cut at wght=%d)' % wght, '; weight instance cut with fontTools instancer', out); n += 1
             continue
         for fn in sorted(os.listdir(d)):
             if not re.fullmatch(rx, fn): continue
@@ -58,7 +61,7 @@ def build(outdir, keys):
             f = TTFont(os.path.join(d, fn), recalcTimestamp=False)
             style = B.style_from_file(prefix, fn)
             out = os.path.join(outdir, '%s-%s.ttf' % (psp, style.replace(' ', '')))
-            finish(f, fam, psp, style, fn, '', out); n += 1
+            finish(f, key, fam, psp, style, fn, '', out); n += 1
     print('%d fonts in %s' % (n, outdir))
 
 

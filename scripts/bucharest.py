@@ -5,7 +5,8 @@ The Bucharest fonts are the OFL fonts of upstream/ with a new name table (family
 nothing else changed (check-bucharest.py proves it table by table).  The only other change is that the variable Nunito is cut into static weights (fontTools instancer): CHANGES.md.
 Upstream copyright, trademark, designer, licence records (name ids 0, 7, 8, 9, 10, 11, 12, 13, 14) are kept as they are.
 """
-import os, re
+import os, re, struct
+from fontTools.ttLib.tables.DefaultTable import DefaultTable
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UPSTREAM = os.path.join(ROOT, 'upstream')
@@ -30,6 +31,24 @@ FAMILIES = [
 
 # Nunito is variable: weights cut out of it (name, wght)
 NUNITO_WEIGHTS = [('ExtraLight', 200), ('Light', 300), ('Regular', 400), ('Medium', 500), ('SemiBold', 600), ('Bold', 700), ('ExtraBold', 800), ('Black', 900)]
+
+# line metrics per 1000 units of size, as the Mac's CoreText reports them for Apple's counterpart (measured on macOS 26.7.2 with tests/ctmetrics.c: METRICS.md): (ascent, descent, leading)
+SF = (966.80, 210.94, 0.0)
+NEW_YORK = (952.15, 241.21, 0.0)
+METRICS = {'ui': SF, 'uidisplay': SF, 'mono': SF, 'rounded': SF, 'serif': NEW_YORK}
+
+
+def apply_metrics(font, m):
+    """set hhea and the OS/2 typographic line metrics to m.  The six numbers are patched into the raw table bytes, so no other table is recompiled."""
+    upem = font['head'].unitsPerEm
+    asc, desc, lead = (round(v * upem / 1000.0) for v in m)
+    for tag, offset in (('hhea', 4), ('OS/2', 68)):
+        data = bytearray(font[tag].compile(font) if font.isLoaded(tag) else font.reader[tag])
+        data[offset:offset + 6] = struct.pack('>hhh', asc, -desc, lead)
+        t = DefaultTable(tag)
+        t.data = bytes(data)
+        font.tables[tag] = t
+
 
 # name ids rewritten here; 21, 22, 25 (WWS names, variations PostScript prefix) are dropped because they would still carry the upstream's name
 REWRITTEN = (1, 2, 3, 4, 6, 16, 17, 21, 22, 25)

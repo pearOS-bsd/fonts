@@ -45,8 +45,13 @@ for fam_row in B.FAMILIES:
             a, b = TTFont(s), f
             ta, tb = set(a.reader.tables), set(b.reader.tables)
             if ta - {'DSIG'} != tb: errs.append('table set differs: %s' % sorted(ta ^ tb))
-            for t in sorted(tb - {'name', 'head'}):
+            changed = {'name', 'head'} | ({'hhea', 'OS/2'} if key in B.METRICS else set())
+            for t in sorted(tb - changed):
                 if a.reader[t] != b.reader[t]: errs.append('table %s changed' % t)
+            if key in B.METRICS:          # hhea and OS/2 may differ only in the line metrics of METRICS.md
+                B.apply_metrics(a, B.METRICS[key])
+                for t in ('hhea', 'OS/2'):
+                    if a.tables[t].data != b.reader[t]: errs.append('table %s differs beyond the line metrics' % t)
             ha, hb = a['head'], b['head']
             for k in ('unitsPerEm', 'created', 'modified', 'xMin', 'yMin', 'xMax', 'yMax', 'macStyle', 'flags', 'indexToLocFormat'):
                 if getattr(ha, k) != getattr(hb, k): errs.append('head.%s changed' % k)
