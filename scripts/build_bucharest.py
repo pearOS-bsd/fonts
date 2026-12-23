@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
 import bucharest as B
+import fruit
 
 
 def upstream_version(f):
@@ -13,7 +14,9 @@ def upstream_version(f):
     return m.group(1) if m else '0'
 
 
-def finish(f, key, fam, psp, style, src, note, out):
+def finish(f, key, fam, psp, style, src, note, out, weight=None):
+    fruit.add_fruits(f, weight)
+    note += '; glyphs for U+E9EA (pear) and U+F8FF (a plain apple) added (scripts/fruit.py)'
     if key in B.METRICS:
         B.apply_metrics(f, B.METRICS[key])
         note += '; line metrics set to the measured values of the Mac counterpart (METRICS.md)'
@@ -53,7 +56,7 @@ def build(outdir, keys):
                     style = style or 'Regular'
                     set_ribbi(f, style)
                     out = os.path.join(outdir, '%s-%s.ttf' % (psp, style.replace(' ', '')))
-                    finish(f, key, fam, psp, style, 'Nunito (variable font cut at wght=%d)' % wght, '; weight instance cut with fontTools instancer', out); n += 1
+                    finish(f, key, fam, psp, style, 'Nunito (variable font cut at wght=%d)' % wght, '; weight instance cut with fontTools instancer', out, wght); n += 1
             continue
         for fn in sorted(os.listdir(d)):
             if '[' in fn or not re.fullmatch(rx, fn): continue

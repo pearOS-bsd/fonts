@@ -9,6 +9,18 @@ Each font is a modified version in the sense of the SIL Open Font License 1.1.  
 * Bucharest Rounded only: static weights cut from the variable Nunito with the fontTools instancer (Nunito has no static release we import).
 * `DSIG` removed (the signature cannot survive a change).
 
+## The pear and the apple (`scripts/fruit.py`, family and compatibility set)
+Two glyphs drawn by pearOS (BSD-2-Clause, no upstream and no Apple outline used) are added to every Bucharest font, static and variable, upright and italic:
+* **U+E9EA, the pear**: the symbol of pearOS, typed with Option-Shift-K on our keyboard layouts (`HIToolbox/keylayout`).
+* **U+F8FF, an apple**: documents made on a Mac use this private code point for Apple's logo, so it must not be empty.  Ours is the fruit, a plain apple with a stem, a leaf and no
+  bite.  It is **not** Apple's logo, which is Apple's trademark.  (Nunito, the source of Bucharest Rounded, had a glyph of its own at U+F8FF: the code point now shows our apple.)
+
+The stem, leaf and body get heavier with the weight (`gvar` deltas in the variable files), italics are slanted by the italic angle, the advance is 0.7 em (0.6 em in the monospace
+fonts).  `LastResort.otf` is not changed.
+
+U+E9EA was chosen because nothing we know of uses it: it is outside Apple's corporate private range (U+F860-U+F8FF, Unicode's `CORPCHAR.TXT`), outside plane 16 (SF Symbols), mapped by
+none of the upstream fonts, by no font of macOS (checked on every CI run, `tests/ctpear.c scan`) and by none of Apple's keyboard layouts.
+
 ## Compatibility set (`scripts/build-compat.py`)
 The same fonts again, at the file names and under the PostScript names of Apple's system fonts, because Apple's font registry asks for exactly those.
 * PostScript name (id 6) is Apple's identifier; family, full name, copyright and licence stay ours and the upstream's.

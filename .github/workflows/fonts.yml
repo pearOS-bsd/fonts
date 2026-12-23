@@ -12,6 +12,8 @@ jobs:
         run: python3 scripts/fetch-upstream.py --check
       - name: build the image layout
         run: python3 scripts/install.py "$PWD/root"
+      - name: the build is reproducible
+        run: python3 scripts/install.py "$PWD/root2" && diff -r root root2 && rm -rf root2
       - name: check the family and the compatibility set
         run: |
           python3 scripts/check-bucharest.py root/Library/Fonts
@@ -21,7 +23,7 @@ jobs:
         with: { name: fonts-root, path: fonts-root.tar }
   coretext:
     needs: build
-    runs-on: macos-15
+    runs-on: macos-26-intel
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -29,4 +31,8 @@ jobs:
       - name: Apple's CoreText reads every font and finds every face
         run: |
           tar -xf fonts-root.tar
-          sh tests/coretext.sh root/System/Library/Fonts root/Library/Fonts
+          RENDER="$PWD/pear.ppm" sh tests/coretext.sh root/System/Library/Fonts root/Library/Fonts
+          sips -s format png pear.ppm --out pear.png || true
+          cc -arch x86_64 -mmacosx-version-min=14.0 -O2 -o ctpear-x86_64 tests/ctpear.c -framework CoreText -framework CoreGraphics -framework CoreFoundation
+      - uses: actions/upload-artifact@v4
+        with: { name: pear-render, path: "pear.p*\nctpear-x86_64" }
