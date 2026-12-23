@@ -25,3 +25,6 @@ Apple programs ask for `.AppleSystemUIFont`, `.SF NS`, `SF Pro Text`, `SF Pro Di
 
 ## Licence
 Each font keeps its upstream licence (SIL OFL 1.1). The scripts and documents of this repository: BSD-2-Clause.
+
+## Status 2026-12-23 (paused)
+Upstream OFL fonts fetched (upstream/, SOURCES.tsv), scripts/fetch-upstream.py, build-bucharest.py, check-bucharest.py written; the renamed Bucharest fonts, METRICS.md, the alias table and the image install are NOT done yet (task paused by the owner to free an agent slot).
