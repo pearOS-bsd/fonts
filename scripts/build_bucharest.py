@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build-bucharest.py OUTDIR [KEY...]: build the Bucharest fonts (renamed OFL fonts) from upstream/ into OUTDIR (one .ttf per style).
+"""build_bucharest.py OUTDIR [KEY...]: build the Bucharest fonts (renamed OFL fonts) from upstream/ into OUTDIR (one .ttf per style).
 Needs fontTools.  Name table rewrite only (bucharest.py); Nunito's variable font is cut into static weights first (CHANGES.md)."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -56,7 +56,7 @@ def build(outdir, keys):
                     finish(f, key, fam, psp, style, 'Nunito (variable font cut at wght=%d)' % wght, '; weight instance cut with fontTools instancer', out); n += 1
             continue
         for fn in sorted(os.listdir(d)):
-            if not re.fullmatch(rx, fn): continue
+            if '[' in fn or not re.fullmatch(rx, fn): continue
             if key == 'ui' and fn.startswith('InterDisplay'): continue
             f = TTFont(os.path.join(d, fn), recalcTimestamp=False)
             style = B.style_from_file(prefix, fn)

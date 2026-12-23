@@ -15,7 +15,7 @@ def src_of(fam_row, style, outname):
     d = os.path.join(B.UPSTREAM, folder)
     if key == 'rounded': return None
     for fn in os.listdir(d):
-        if re.fullmatch(rx, fn) and not (key == 'ui' and fn.startswith('InterDisplay')) and B.style_from_file(prefix, fn) == style: return os.path.join(d, fn)
+        if '[' not in fn and re.fullmatch(rx, fn) and not (key == 'ui' and fn.startswith('InterDisplay')) and B.style_from_file(prefix, fn) == style: return os.path.join(d, fn)
 
 out = sys.argv[1]; bad = 0; seen_ps = {}; seen_uid = {}; n = 0
 for fam_row in B.FAMILIES:

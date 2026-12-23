@@ -1,0 +1,19 @@
+# Changes made to the upstream fonts
+
+Each font is a modified version in the sense of the SIL Open Font License 1.1.  The upstream files are unchanged in `upstream/`.
+
+## Bucharest family (`scripts/build_bucharest.py`)
+* `name` table: family, subfamily, full name, PostScript name, unique id and typographic family are ours; the description records the source file.  Copyright, trademark, designer and
+  licence records are kept.  WWS names and the variations PostScript prefix (ids 21, 22, 25) are dropped: they would still carry the upstream's name.
+* Line metrics of UI, UI Display, Mono, Serif and Rounded set to the Mac's values (`METRICS.md`).
+* Bucharest Rounded only: static weights cut from the variable Nunito with the fontTools instancer (Nunito has no static release we import).
+* `DSIG` removed (the signature cannot survive a change).
+
+## Compatibility set (`scripts/build-compat.py`)
+The same fonts again, at the file names and under the PostScript names of Apple's system fonts, because Apple's font registry asks for exactly those.
+* PostScript name (id 6) is Apple's identifier; family, full name, copyright and licence stay ours and the upstream's.
+* Variable files (the SF, New York and script fonts): the upstream variable font, default instance moved to Regular where it was not, the width axis pinned, `STAT` removed, and the
+  named instances replaced by Apple's face names on the `wght` axis (the SF weight words mapped to 1 / 100 / 200 ... 900, clamped to what the upstream design covers).  Width and
+  grade variants SF has and the upstream does not (`Condensed`, `Expanded`, `G1`...`G4`) point at the same design, 0.25 apart on `wght` so CoreText keeps them as separate faces.
+* Static files (`Menlo.ttc`, `Helvetica.ttc`, ...): static Bucharest faces with the Mac's line metrics of that file.  Condensed faces use the normal width.
+* `LastResort.otf`: Unicode's Last Resort High-Efficiency font under the PostScript name CoreText asks for.

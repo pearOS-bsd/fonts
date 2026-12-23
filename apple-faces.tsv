@@ -1,0 +1,661 @@
+face	SFNS.ttf	.SFNS-Ultralight	.SF NS	Ultralight	30.925
+axis	SFNS.ttf	wdth	30	100	150
+axis	SFNS.ttf	opsz	17	28	96
+axis	SFNS.ttf	GRAD	400	400	1000
+axis	SFNS.ttf	wght	1	400	1000
+face	SFNS.ttf	.SFNS-Thin	.SF NS	Thin	110.725
+face	SFNS.ttf	.SFNS-Light	.SF NS	Light	274.315
+face	SFNS.ttf	.SFNS-Regular	.SF NS	Regular	-1
+face	SFNS.ttf	.SFNS-Medium	.SF NS	Medium	510
+face	SFNS.ttf	.SFNS-Semibold	.SF NS	Semibold	590
+face	SFNS.ttf	.SFNS-Bold	.SF NS	Bold	700
+face	SFNS.ttf	.SFNS-Heavy	.SF NS	Heavy	860
+face	SFNS.ttf	.SFNS-Black	.SF NS	Black	1000
+face	SFNS.ttf	.SFNS-UltraCompressedUltralight	.SF NS	Ultra Compressed Ultralight	30.925
+face	SFNS.ttf	.SFNS-UltraCompressedThin	.SF NS	Ultra Compressed Thin	120.7
+face	SFNS.ttf	.SFNS-UltraCompressedLight	.SF NS	Ultra Compressed Light	270.325
+face	SFNS.ttf	.SFNS-UltraCompressedRegular	.SF NS	Ultra Compressed Regular	410
+face	SFNS.ttf	.SFNS-UltraCompressedMedium	.SF NS	Ultra Compressed Medium	540
+face	SFNS.ttf	.SFNS-UltraCompressedSemibold	.SF NS	Ultra Compressed Semibold	650
+face	SFNS.ttf	.SFNS-UltraCompressedBold	.SF NS	Ultra Compressed Bold	760
+face	SFNS.ttf	.SFNS-UltraCompressedHeavy	.SF NS	Ultra Compressed Heavy	870
+face	SFNS.ttf	.SFNS-UltraCompressedBlack	.SF NS	Ultra Compressed Black	1000
+face	SFNS.ttf	.SFNS-ExtraCompressedUltralight	.SF NS	Extra Compressed Ultralight	30.925
+face	SFNS.ttf	.SFNS-ExtraCompressedThin	.SF NS	Extra Compressed Thin	120.7
+face	SFNS.ttf	.SFNS-ExtraCompressedLight	.SF NS	Extra Compressed Light	270.325
+face	SFNS.ttf	.SFNS-ExtraCompressedRegular	.SF NS	Extra Compressed Regular	410
+face	SFNS.ttf	.SFNS-ExtraCompressedMedium	.SF NS	Extra Compressed Medium	540
+face	SFNS.ttf	.SFNS-ExtraCompressedSemibold	.SF NS	Extra Compressed Semibold	650
+face	SFNS.ttf	.SFNS-ExtraCompressedBold	.SF NS	Extra Compressed Bold	760
+face	SFNS.ttf	.SFNS-ExtraCompressedHeavy	.SF NS	Extra Compressed Heavy	870
+face	SFNS.ttf	.SFNS-ExtraCompressedBlack	.SF NS	Extra Compressed Black	1000
+face	SFNS.ttf	.SFNS-CompressedUltralight	.SF NS	Compressed Ultralight	30.925
+face	SFNS.ttf	.SFNS-CompressedThin	.SF NS	Compressed Thin	120.7
+face	SFNS.ttf	.SFNS-CompressedLight	.SF NS	Compressed Light	270.325
+face	SFNS.ttf	.SFNS-CompressedRegular	.SF NS	Compressed Regular	410
+face	SFNS.ttf	.SFNS-CompressedMedium	.SF NS	Compressed Medium	540
+face	SFNS.ttf	.SFNS-CompressedSemibold	.SF NS	Compressed Semibold	650
+face	SFNS.ttf	.SFNS-CompressedBold	.SF NS	Compressed Bold	760
+face	SFNS.ttf	.SFNS-CompressedHeavy	.SF NS	Compressed Heavy	870
+face	SFNS.ttf	.SFNS-CompressedBlack	.SF NS	Compressed Black	1000
+face	SFNS.ttf	.SFNS-CondensedUltralight	.SF NS	Condensed Ultralight	30.925
+face	SFNS.ttf	.SFNS-CondensedThin	.SF NS	Condensed Thin	120.7
+face	SFNS.ttf	.SFNS-CondensedLight	.SF NS	Condensed Light	270.325
+face	SFNS.ttf	.SFNS-CondensedRegular	.SF NS	Condensed Regular	410
+face	SFNS.ttf	.SFNS-CondensedMedium	.SF NS	Condensed Medium	540
+face	SFNS.ttf	.SFNS-CondensedSemibold	.SF NS	Condensed Semibold	650
+face	SFNS.ttf	.SFNS-CondensedBold	.SF NS	Condensed Bold	760
+face	SFNS.ttf	.SFNS-CondensedHeavy	.SF NS	Condensed Heavy	870
+face	SFNS.ttf	.SFNS-CondensedBlack	.SF NS	Condensed Black	1000
+face	SFNS.ttf	.SFNS-SemiCondensedUltralight	.SF NS	Semi Condensed Ultralight	30.925
+face	SFNS.ttf	.SFNS-SemiCondensedThin	.SF NS	Semi Condensed Thin	120.7
+face	SFNS.ttf	.SFNS-SemiCondensedLight	.SF NS	Semi Condensed Light	270.325
+face	SFNS.ttf	.SFNS-SemiCondensedRegular	.SF NS	Semi Condensed Regular	410
+face	SFNS.ttf	.SFNS-SemiCondensedMedium	.SF NS	Semi Condensed Medium	540
+face	SFNS.ttf	.SFNS-SemiCondensedSemibold	.SF NS	Semi Condensed Semibold	650
+face	SFNS.ttf	.SFNS-SemiCondensedBold	.SF NS	Semi Condensed Bold	760
+face	SFNS.ttf	.SFNS-SemiCondensedHeavy	.SF NS	Semi Condensed Heavy	870
+face	SFNS.ttf	.SFNS-SemiCondensedBlack	.SF NS	Semi Condensed Black	1000
+face	SFNS.ttf	.SFNS-SemiExpandedUltralight	.SF NS	Semi Expanded Ultralight	30.925
+face	SFNS.ttf	.SFNS-SemiExpandedThin	.SF NS	Semi Expanded Thin	120.7
+face	SFNS.ttf	.SFNS-SemiExpandedLight	.SF NS	Semi Expanded Light	270.325
+face	SFNS.ttf	.SFNS-SemiExpandedRegular	.SF NS	Semi Expanded Regular	410
+face	SFNS.ttf	.SFNS-SemiExpandedMedium	.SF NS	Semi Expanded Medium	540
+face	SFNS.ttf	.SFNS-SemiExpandedSemibold	.SF NS	Semi Expanded Semibold	650
+face	SFNS.ttf	.SFNS-SemiExpandedBold	.SF NS	Semi Expanded Bold	760
+face	SFNS.ttf	.SFNS-SemiExpandedHeavy	.SF NS	Semi Expanded Heavy	870
+face	SFNS.ttf	.SFNS-SemiExpandedBlack	.SF NS	Semi Expanded Black	1000
+face	SFNS.ttf	.SFNS-ExpandedUltralight	.SF NS	Expanded Ultralight	30.925
+face	SFNS.ttf	.SFNS-ExpandedThin	.SF NS	Expanded Thin	120.7
+face	SFNS.ttf	.SFNS-ExpandedLight	.SF NS	Expanded Light	270.325
+face	SFNS.ttf	.SFNS-ExpandedRegular	.SF NS	Expanded Regular	410
+face	SFNS.ttf	.SFNS-ExpandedMedium	.SF NS	Expanded Medium	540
+face	SFNS.ttf	.SFNS-ExpandedSemibold	.SF NS	Expanded Semibold	650
+face	SFNS.ttf	.SFNS-ExpandedBold	.SF NS	Expanded Bold	760
+face	SFNS.ttf	.SFNS-ExpandedHeavy	.SF NS	Expanded Heavy	870
+face	SFNS.ttf	.SFNS-ExpandedBlack	.SF NS	Expanded Black	1000
+face	SFNS.ttf	.SFNS-ExtraExpandedUltralight	.SF NS	Extra Expanded Ultralight	30.925
+face	SFNS.ttf	.SFNS-ExtraExpandedThin	.SF NS	Extra Expanded Thin	120.7
+face	SFNS.ttf	.SFNS-ExtraExpandedLight	.SF NS	Extra Expanded Light	270.325
+face	SFNS.ttf	.SFNS-ExtraExpandedRegular	.SF NS	Extra Expanded Regular	410
+face	SFNS.ttf	.SFNS-ExtraExpandedMedium	.SF NS	Extra Expanded Medium	540
+face	SFNS.ttf	.SFNS-ExtraExpandedSemibold	.SF NS	Extra Expanded Semibold	650
+face	SFNS.ttf	.SFNS-ExtraExpandedBold	.SF NS	Extra Expanded Bold	760
+face	SFNS.ttf	.SFNS-ExtraExpandedHeavy	.SF NS	Extra Expanded Heavy	870
+face	SFNS.ttf	.SFNS-ExtraExpandedBlack	.SF NS	Extra Expanded Black	1000
+face	SFNS.ttf	.SFNS-UltralightG1	.SF NS	Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-UltralightG2	.SF NS	Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-UltralightG3	.SF NS	Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-UltralightG4	.SF NS	Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-ThinG1	.SF NS	Thin G1	110.725
+face	SFNS.ttf	.SFNS-ThinG2	.SF NS	Thin G2	110.725
+face	SFNS.ttf	.SFNS-ThinG3	.SF NS	Thin G3	110.725
+face	SFNS.ttf	.SFNS-ThinG4	.SF NS	Thin G4	110.725
+face	SFNS.ttf	.SFNS-LightG1	.SF NS	Light G1	274.315
+face	SFNS.ttf	.SFNS-LightG2	.SF NS	Light G2	274.315
+face	SFNS.ttf	.SFNS-LightG3	.SF NS	Light G3	274.315
+face	SFNS.ttf	.SFNS-LightG4	.SF NS	Light G4	274.315
+face	SFNS.ttf	.SFNS-RegularG1	.SF NS	Regular G1	-1
+face	SFNS.ttf	.SFNS-RegularG2	.SF NS	Regular G2	-1
+face	SFNS.ttf	.SFNS-RegularG3	.SF NS	Regular G3	-1
+face	SFNS.ttf	.SFNS-RegularG4	.SF NS	Regular G4	-1
+face	SFNS.ttf	.SFNS-MediumG1	.SF NS	Medium G1	510
+face	SFNS.ttf	.SFNS-MediumG2	.SF NS	Medium G2	510
+face	SFNS.ttf	.SFNS-MediumG3	.SF NS	Medium G3	510
+face	SFNS.ttf	.SFNS-MediumG4	.SF NS	Medium G4	510
+face	SFNS.ttf	.SFNS-SemiboldG1	.SF NS	Semibold G1	590
+face	SFNS.ttf	.SFNS-SemiboldG2	.SF NS	Semibold G2	590
+face	SFNS.ttf	.SFNS-SemiboldG3	.SF NS	Semibold G3	590
+face	SFNS.ttf	.SFNS-SemiboldG4	.SF NS	Semibold G4	590
+face	SFNS.ttf	.SFNS-BoldG1	.SF NS	Bold G1	700
+face	SFNS.ttf	.SFNS-BoldG2	.SF NS	Bold G2	700
+face	SFNS.ttf	.SFNS-BoldG3	.SF NS	Bold G3	700
+face	SFNS.ttf	.SFNS-BoldG4	.SF NS	Bold G4	700
+face	SFNS.ttf	.SFNS-HeavyG1	.SF NS	Heavy G1	860
+face	SFNS.ttf	.SFNS-HeavyG2	.SF NS	Heavy G2	860
+face	SFNS.ttf	.SFNS-HeavyG3	.SF NS	Heavy G3	860
+face	SFNS.ttf	.SFNS-HeavyG4	.SF NS	Heavy G4	860
+face	SFNS.ttf	.SFNS-UltraCompressedUltralightG1	.SF NS	Ultra Compressed Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-UltraCompressedUltralightG2	.SF NS	Ultra Compressed Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-UltraCompressedUltralightG3	.SF NS	Ultra Compressed Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-UltraCompressedUltralightG4	.SF NS	Ultra Compressed Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-UltraCompressedThinG1	.SF NS	Ultra Compressed Thin G1	120.7
+face	SFNS.ttf	.SFNS-UltraCompressedThinG2	.SF NS	Ultra Compressed Thin G2	120.7
+face	SFNS.ttf	.SFNS-UltraCompressedThinG3	.SF NS	Ultra Compressed Thin G3	120.7
+face	SFNS.ttf	.SFNS-UltraCompressedThinG4	.SF NS	Ultra Compressed Thin G4	120.7
+face	SFNS.ttf	.SFNS-UltraCompressedLightG1	.SF NS	Ultra Compressed Light G1	270.325
+face	SFNS.ttf	.SFNS-UltraCompressedLightG2	.SF NS	Ultra Compressed Light G2	270.325
+face	SFNS.ttf	.SFNS-UltraCompressedLightG3	.SF NS	Ultra Compressed Light G3	270.325
+face	SFNS.ttf	.SFNS-UltraCompressedLightG4	.SF NS	Ultra Compressed Light G4	270.325
+face	SFNS.ttf	.SFNS-UltraCompressedRegularG1	.SF NS	Ultra Compressed Regular G1	410
+face	SFNS.ttf	.SFNS-UltraCompressedRegularG2	.SF NS	Ultra Compressed Regular G2	410
+face	SFNS.ttf	.SFNS-UltraCompressedRegularG3	.SF NS	Ultra Compressed Regular G3	410
+face	SFNS.ttf	.SFNS-UltraCompressedRegularG4	.SF NS	Ultra Compressed Regular G4	410
+face	SFNS.ttf	.SFNS-UltraCompressedMediumG1	.SF NS	Ultra Compressed Medium G1	540
+face	SFNS.ttf	.SFNS-UltraCompressedMediumG2	.SF NS	Ultra Compressed Medium G2	540
+face	SFNS.ttf	.SFNS-UltraCompressedMediumG3	.SF NS	Ultra Compressed Medium G3	540
+face	SFNS.ttf	.SFNS-UltraCompressedMediumG4	.SF NS	Ultra Compressed Medium G4	540
+face	SFNS.ttf	.SFNS-UltraCompressedSemiboldG1	.SF NS	Ultra Compressed Semibold G1	650
+face	SFNS.ttf	.SFNS-UltraCompressedSemiboldG2	.SF NS	Ultra Compressed Semibold G2	650
+face	SFNS.ttf	.SFNS-UltraCompressedSemiboldG3	.SF NS	Ultra Compressed Semibold G3	650
+face	SFNS.ttf	.SFNS-UltraCompressedSemiboldG4	.SF NS	Ultra Compressed Semibold G4	650
+face	SFNS.ttf	.SFNS-UltraCompressedBoldG1	.SF NS	Ultra Compressed Bold G1	760
+face	SFNS.ttf	.SFNS-UltraCompressedBoldG2	.SF NS	Ultra Compressed Bold G2	760
+face	SFNS.ttf	.SFNS-UltraCompressedBoldG3	.SF NS	Ultra Compressed Bold G3	760
+face	SFNS.ttf	.SFNS-UltraCompressedBoldG4	.SF NS	Ultra Compressed Bold G4	760
+face	SFNS.ttf	.SFNS-UltraCompressedHeavyG1	.SF NS	Ultra Compressed Heavy G1	870
+face	SFNS.ttf	.SFNS-UltraCompressedHeavyG2	.SF NS	Ultra Compressed Heavy G2	870
+face	SFNS.ttf	.SFNS-UltraCompressedHeavyG3	.SF NS	Ultra Compressed Heavy G3	870
+face	SFNS.ttf	.SFNS-UltraCompressedHeavyG4	.SF NS	Ultra Compressed Heavy G4	870
+face	SFNS.ttf	.SFNS-ExtraCompressedUltralightG1	.SF NS	Extra Compressed Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-ExtraCompressedUltralightG2	.SF NS	Extra Compressed Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-ExtraCompressedUltralightG3	.SF NS	Extra Compressed Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-ExtraCompressedUltralightG4	.SF NS	Extra Compressed Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-ExtraCompressedThinG1	.SF NS	Extra Compressed Thin G1	120.7
+face	SFNS.ttf	.SFNS-ExtraCompressedThinG2	.SF NS	Extra Compressed Thin G2	120.7
+face	SFNS.ttf	.SFNS-ExtraCompressedThinG3	.SF NS	Extra Compressed Thin G3	120.7
+face	SFNS.ttf	.SFNS-ExtraCompressedThinG4	.SF NS	Extra Compressed Thin G4	120.7
+face	SFNS.ttf	.SFNS-ExtraCompressedLightG1	.SF NS	Extra Compressed Light G1	270.325
+face	SFNS.ttf	.SFNS-ExtraCompressedLightG2	.SF NS	Extra Compressed Light G2	270.325
+face	SFNS.ttf	.SFNS-ExtraCompressedLightG3	.SF NS	Extra Compressed Light G3	270.325
+face	SFNS.ttf	.SFNS-ExtraCompressedLightG4	.SF NS	Extra Compressed Light G4	270.325
+face	SFNS.ttf	.SFNS-ExtraCompressedRegularG1	.SF NS	Extra Compressed Regular G1	410
+face	SFNS.ttf	.SFNS-ExtraCompressedRegularG2	.SF NS	Extra Compressed Regular G2	410
+face	SFNS.ttf	.SFNS-ExtraCompressedRegularG3	.SF NS	Extra Compressed Regular G3	410
+face	SFNS.ttf	.SFNS-ExtraCompressedRegularG4	.SF NS	Extra Compressed Regular G4	410
+face	SFNS.ttf	.SFNS-ExtraCompressedMediumG1	.SF NS	Extra Compressed Medium G1	540
+face	SFNS.ttf	.SFNS-ExtraCompressedMediumG2	.SF NS	Extra Compressed Medium G2	540
+face	SFNS.ttf	.SFNS-ExtraCompressedMediumG3	.SF NS	Extra Compressed Medium G3	540
+face	SFNS.ttf	.SFNS-ExtraCompressedMediumG4	.SF NS	Extra Compressed Medium G4	540
+face	SFNS.ttf	.SFNS-ExtraCompressedSemiboldG1	.SF NS	Extra Compressed Semibold G1	650
+face	SFNS.ttf	.SFNS-ExtraCompressedSemiboldG2	.SF NS	Extra Compressed Semibold G2	650
+face	SFNS.ttf	.SFNS-ExtraCompressedSemiboldG3	.SF NS	Extra Compressed Semibold G3	650
+face	SFNS.ttf	.SFNS-ExtraCompressedSemiboldG4	.SF NS	Extra Compressed Semibold G4	650
+face	SFNS.ttf	.SFNS-ExtraCompressedBoldG1	.SF NS	Extra Compressed Bold G1	760
+face	SFNS.ttf	.SFNS-ExtraCompressedBoldG2	.SF NS	Extra Compressed Bold G2	760
+face	SFNS.ttf	.SFNS-ExtraCompressedBoldG3	.SF NS	Extra Compressed Bold G3	760
+face	SFNS.ttf	.SFNS-ExtraCompressedBoldG4	.SF NS	Extra Compressed Bold G4	760
+face	SFNS.ttf	.SFNS-ExtraCompressedHeavyG1	.SF NS	Extra Compressed Heavy G1	870
+face	SFNS.ttf	.SFNS-ExtraCompressedHeavyG2	.SF NS	Extra Compressed Heavy G2	870
+face	SFNS.ttf	.SFNS-ExtraCompressedHeavyG3	.SF NS	Extra Compressed Heavy G3	870
+face	SFNS.ttf	.SFNS-ExtraCompressedHeavyG4	.SF NS	Extra Compressed Heavy G4	870
+face	SFNS.ttf	.SFNS-CompressedUltralightG1	.SF NS	Compressed Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-CompressedUltralightG2	.SF NS	Compressed Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-CompressedUltralightG3	.SF NS	Compressed Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-CompressedUltralightG4	.SF NS	Compressed Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-CompressedThinG1	.SF NS	Compressed Thin G1	120.7
+face	SFNS.ttf	.SFNS-CompressedThinG2	.SF NS	Compressed Thin G2	120.7
+face	SFNS.ttf	.SFNS-CompressedThinG3	.SF NS	Compressed Thin G3	120.7
+face	SFNS.ttf	.SFNS-CompressedThinG4	.SF NS	Compressed Thin G4	120.7
+face	SFNS.ttf	.SFNS-CompressedLightG1	.SF NS	Compressed Light G1	270.325
+face	SFNS.ttf	.SFNS-CompressedLightG2	.SF NS	Compressed Light G2	270.325
+face	SFNS.ttf	.SFNS-CompressedLightG3	.SF NS	Compressed Light G3	270.325
+face	SFNS.ttf	.SFNS-CompressedLightG4	.SF NS	Compressed Light G4	270.325
+face	SFNS.ttf	.SFNS-CompressedRegularG1	.SF NS	Compressed Regular G1	410
+face	SFNS.ttf	.SFNS-CompressedRegularG2	.SF NS	Compressed Regular G2	410
+face	SFNS.ttf	.SFNS-CompressedRegularG3	.SF NS	Compressed Regular G3	410
+face	SFNS.ttf	.SFNS-CompressedRegularG4	.SF NS	Compressed Regular G4	410
+face	SFNS.ttf	.SFNS-CompressedMediumG1	.SF NS	Compressed Medium G1	540
+face	SFNS.ttf	.SFNS-CompressedMediumG2	.SF NS	Compressed Medium G2	540
+face	SFNS.ttf	.SFNS-CompressedMediumG3	.SF NS	Compressed Medium G3	540
+face	SFNS.ttf	.SFNS-CompressedMediumG4	.SF NS	Compressed Medium G4	540
+face	SFNS.ttf	.SFNS-CompressedSemiboldG1	.SF NS	Compressed Semibold G1	650
+face	SFNS.ttf	.SFNS-CompressedSemiboldG2	.SF NS	Compressed Semibold G2	650
+face	SFNS.ttf	.SFNS-CompressedSemiboldG3	.SF NS	Compressed Semibold G3	650
+face	SFNS.ttf	.SFNS-CompressedSemiboldG4	.SF NS	Compressed Semibold G4	650
+face	SFNS.ttf	.SFNS-CompressedBoldG1	.SF NS	Compressed Bold G1	760
+face	SFNS.ttf	.SFNS-CompressedBoldG2	.SF NS	Compressed Bold G2	760
+face	SFNS.ttf	.SFNS-CompressedBoldG3	.SF NS	Compressed Bold G3	760
+face	SFNS.ttf	.SFNS-CompressedBoldG4	.SF NS	Compressed Bold G4	760
+face	SFNS.ttf	.SFNS-CompressedHeavyG1	.SF NS	Compressed Heavy G1	870
+face	SFNS.ttf	.SFNS-CompressedHeavyG2	.SF NS	Compressed Heavy G2	870
+face	SFNS.ttf	.SFNS-CompressedHeavyG3	.SF NS	Compressed Heavy G3	870
+face	SFNS.ttf	.SFNS-CompressedHeavyG4	.SF NS	Compressed Heavy G4	870
+face	SFNS.ttf	.SFNS-CondensedUltralightG1	.SF NS	Condensed Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-CondensedUltralightG2	.SF NS	Condensed Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-CondensedUltralightG3	.SF NS	Condensed Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-CondensedUltralightG4	.SF NS	Condensed Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-CondensedThinG1	.SF NS	Condensed Thin G1	120.7
+face	SFNS.ttf	.SFNS-CondensedThinG2	.SF NS	Condensed Thin G2	120.7
+face	SFNS.ttf	.SFNS-CondensedThinG3	.SF NS	Condensed Thin G3	120.7
+face	SFNS.ttf	.SFNS-CondensedThinG4	.SF NS	Condensed Thin G4	120.7
+face	SFNS.ttf	.SFNS-CondensedLightG1	.SF NS	Condensed Light G1	270.325
+face	SFNS.ttf	.SFNS-CondensedLightG2	.SF NS	Condensed Light G2	270.325
+face	SFNS.ttf	.SFNS-CondensedLightG3	.SF NS	Condensed Light G3	270.325
+face	SFNS.ttf	.SFNS-CondensedLightG4	.SF NS	Condensed Light G4	270.325
+face	SFNS.ttf	.SFNS-CondensedRegularG1	.SF NS	Condensed Regular G1	410
+face	SFNS.ttf	.SFNS-CondensedRegularG2	.SF NS	Condensed Regular G2	410
+face	SFNS.ttf	.SFNS-CondensedRegularG3	.SF NS	Condensed Regular G3	410
+face	SFNS.ttf	.SFNS-CondensedRegularG4	.SF NS	Condensed Regular G4	410
+face	SFNS.ttf	.SFNS-CondensedMediumG1	.SF NS	Condensed Medium G1	540
+face	SFNS.ttf	.SFNS-CondensedMediumG2	.SF NS	Condensed Medium G2	540
+face	SFNS.ttf	.SFNS-CondensedMediumG3	.SF NS	Condensed Medium G3	540
+face	SFNS.ttf	.SFNS-CondensedMediumG4	.SF NS	Condensed Medium G4	540
+face	SFNS.ttf	.SFNS-CondensedSemiboldG1	.SF NS	Condensed Semibold G1	650
+face	SFNS.ttf	.SFNS-CondensedSemiboldG2	.SF NS	Condensed Semibold G2	650
+face	SFNS.ttf	.SFNS-CondensedSemiboldG3	.SF NS	Condensed Semibold G3	650
+face	SFNS.ttf	.SFNS-CondensedSemiboldG4	.SF NS	Condensed Semibold G4	650
+face	SFNS.ttf	.SFNS-CondensedBoldG1	.SF NS	Condensed Bold G1	760
+face	SFNS.ttf	.SFNS-CondensedBoldG2	.SF NS	Condensed Bold G2	760
+face	SFNS.ttf	.SFNS-CondensedBoldG3	.SF NS	Condensed Bold G3	760
+face	SFNS.ttf	.SFNS-CondensedBoldG4	.SF NS	Condensed Bold G4	760
+face	SFNS.ttf	.SFNS-CondensedHeavyG1	.SF NS	Condensed Heavy G1	870
+face	SFNS.ttf	.SFNS-CondensedHeavyG2	.SF NS	Condensed Heavy G2	870
+face	SFNS.ttf	.SFNS-CondensedHeavyG3	.SF NS	Condensed Heavy G3	870
+face	SFNS.ttf	.SFNS-CondensedHeavyG4	.SF NS	Condensed Heavy G4	870
+face	SFNS.ttf	.SFNS-SemiCondensedUltralightG1	.SF NS	Semi Condensed Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-SemiCondensedUltralightG2	.SF NS	Semi Condensed Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-SemiCondensedUltralightG3	.SF NS	Semi Condensed Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-SemiCondensedUltralightG4	.SF NS	Semi Condensed Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-SemiCondensedThinG1	.SF NS	Semi Condensed Thin G1	120.7
+face	SFNS.ttf	.SFNS-SemiCondensedThinG2	.SF NS	Semi Condensed Thin G2	120.7
+face	SFNS.ttf	.SFNS-SemiCondensedThinG3	.SF NS	Semi Condensed Thin G3	120.7
+face	SFNS.ttf	.SFNS-SemiCondensedThinG4	.SF NS	Semi Condensed Thin G4	120.7
+face	SFNS.ttf	.SFNS-SemiCondensedLightG1	.SF NS	Semi Condensed Light G1	270.325
+face	SFNS.ttf	.SFNS-SemiCondensedLightG2	.SF NS	Semi Condensed Light G2	270.325
+face	SFNS.ttf	.SFNS-SemiCondensedLightG3	.SF NS	Semi Condensed Light G3	270.325
+face	SFNS.ttf	.SFNS-SemiCondensedLightG4	.SF NS	Semi Condensed Light G4	270.325
+face	SFNS.ttf	.SFNS-SemiCondensedRegularG1	.SF NS	Semi Condensed Regular G1	410
+face	SFNS.ttf	.SFNS-SemiCondensedRegularG2	.SF NS	Semi Condensed Regular G2	410
+face	SFNS.ttf	.SFNS-SemiCondensedRegularG3	.SF NS	Semi Condensed Regular G3	410
+face	SFNS.ttf	.SFNS-SemiCondensedRegularG4	.SF NS	Semi Condensed Regular G4	410
+face	SFNS.ttf	.SFNS-SemiCondensedMediumG1	.SF NS	Semi Condensed Medium G1	540
+face	SFNS.ttf	.SFNS-SemiCondensedMediumG2	.SF NS	Semi Condensed Medium G2	540
+face	SFNS.ttf	.SFNS-SemiCondensedMediumG3	.SF NS	Semi Condensed Medium G3	540
+face	SFNS.ttf	.SFNS-SemiCondensedMediumG4	.SF NS	Semi Condensed Medium G4	540
+face	SFNS.ttf	.SFNS-SemiCondensedSemiboldG1	.SF NS	Semi Condensed Semibold G1	650
+face	SFNS.ttf	.SFNS-SemiCondensedSemiboldG2	.SF NS	Semi Condensed Semibold G2	650
+face	SFNS.ttf	.SFNS-SemiCondensedSemiboldG3	.SF NS	Semi Condensed Semibold G3	650
+face	SFNS.ttf	.SFNS-SemiCondensedSemiboldG4	.SF NS	Semi Condensed Semibold G4	650
+face	SFNS.ttf	.SFNS-SemiCondensedBoldG1	.SF NS	Semi Condensed Bold G1	760
+face	SFNS.ttf	.SFNS-SemiCondensedBoldG2	.SF NS	Semi Condensed Bold G2	760
+face	SFNS.ttf	.SFNS-SemiCondensedBoldG3	.SF NS	Semi Condensed Bold G3	760
+face	SFNS.ttf	.SFNS-SemiCondensedBoldG4	.SF NS	Semi Condensed Bold G4	760
+face	SFNS.ttf	.SFNS-SemiCondensedHeavyG1	.SF NS	Semi Condensed Heavy G1	870
+face	SFNS.ttf	.SFNS-SemiCondensedHeavyG2	.SF NS	Semi Condensed Heavy G2	870
+face	SFNS.ttf	.SFNS-SemiCondensedHeavyG3	.SF NS	Semi Condensed Heavy G3	870
+face	SFNS.ttf	.SFNS-SemiCondensedHeavyG4	.SF NS	Semi Condensed Heavy G4	870
+face	SFNS.ttf	.SFNS-SemiExpandedUltralightG1	.SF NS	Semi Expanded Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-SemiExpandedUltralightG2	.SF NS	Semi Expanded Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-SemiExpandedUltralightG3	.SF NS	Semi Expanded Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-SemiExpandedUltralightG4	.SF NS	Semi Expanded Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-SemiExpandedThinG1	.SF NS	Semi Expanded Thin G1	120.7
+face	SFNS.ttf	.SFNS-SemiExpandedThinG2	.SF NS	Semi Expanded Thin G2	120.7
+face	SFNS.ttf	.SFNS-SemiExpandedThinG3	.SF NS	Semi Expanded Thin G3	120.7
+face	SFNS.ttf	.SFNS-SemiExpandedThinG4	.SF NS	Semi Expanded Thin G4	120.7
+face	SFNS.ttf	.SFNS-SemiExpandedLightG1	.SF NS	Semi Expanded Light G1	270.325
+face	SFNS.ttf	.SFNS-SemiExpandedLightG2	.SF NS	Semi Expanded Light G2	270.325
+face	SFNS.ttf	.SFNS-SemiExpandedLightG3	.SF NS	Semi Expanded Light G3	270.325
+face	SFNS.ttf	.SFNS-SemiExpandedLightG4	.SF NS	Semi Expanded Light G4	270.325
+face	SFNS.ttf	.SFNS-SemiExpandedRegularG1	.SF NS	Semi Expanded Regular G1	410
+face	SFNS.ttf	.SFNS-SemiExpandedRegularG2	.SF NS	Semi Expanded Regular G2	410
+face	SFNS.ttf	.SFNS-SemiExpandedRegularG3	.SF NS	Semi Expanded Regular G3	410
+face	SFNS.ttf	.SFNS-SemiExpandedRegularG4	.SF NS	Semi Expanded Regular G4	410
+face	SFNS.ttf	.SFNS-SemiExpandedMediumG1	.SF NS	Semi Expanded Medium G1	540
+face	SFNS.ttf	.SFNS-SemiExpandedMediumG2	.SF NS	Semi Expanded Medium G2	540
+face	SFNS.ttf	.SFNS-SemiExpandedMediumG3	.SF NS	Semi Expanded Medium G3	540
+face	SFNS.ttf	.SFNS-SemiExpandedMediumG4	.SF NS	Semi Expanded Medium G4	540
+face	SFNS.ttf	.SFNS-SemiExpandedSemiboldG1	.SF NS	Semi Expanded Semibold G1	650
+face	SFNS.ttf	.SFNS-SemiExpandedSemiboldG2	.SF NS	Semi Expanded Semibold G2	650
+face	SFNS.ttf	.SFNS-SemiExpandedSemiboldG3	.SF NS	Semi Expanded Semibold G3	650
+face	SFNS.ttf	.SFNS-SemiExpandedSemiboldG4	.SF NS	Semi Expanded Semibold G4	650
+face	SFNS.ttf	.SFNS-SemiExpandedBoldG1	.SF NS	Semi Expanded Bold G1	760
+face	SFNS.ttf	.SFNS-SemiExpandedBoldG2	.SF NS	Semi Expanded Bold G2	760
+face	SFNS.ttf	.SFNS-SemiExpandedBoldG3	.SF NS	Semi Expanded Bold G3	760
+face	SFNS.ttf	.SFNS-SemiExpandedBoldG4	.SF NS	Semi Expanded Bold G4	760
+face	SFNS.ttf	.SFNS-SemiExpandedHeavyG1	.SF NS	Semi Expanded Heavy G1	870
+face	SFNS.ttf	.SFNS-SemiExpandedHeavyG2	.SF NS	Semi Expanded Heavy G2	870
+face	SFNS.ttf	.SFNS-SemiExpandedHeavyG3	.SF NS	Semi Expanded Heavy G3	870
+face	SFNS.ttf	.SFNS-SemiExpandedHeavyG4	.SF NS	Semi Expanded Heavy G4	870
+face	SFNS.ttf	.SFNS-ExpandedUltralightG1	.SF NS	Expanded Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-ExpandedUltralightG2	.SF NS	Expanded Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-ExpandedUltralightG3	.SF NS	Expanded Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-ExpandedUltralightG4	.SF NS	Expanded Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-ExpandedThinG1	.SF NS	Expanded Thin G1	120.7
+face	SFNS.ttf	.SFNS-ExpandedThinG2	.SF NS	Expanded Thin G2	120.7
+face	SFNS.ttf	.SFNS-ExpandedThinG3	.SF NS	Expanded Thin G3	120.7
+face	SFNS.ttf	.SFNS-ExpandedThinG4	.SF NS	Expanded Thin G4	120.7
+face	SFNS.ttf	.SFNS-ExpandedLightG1	.SF NS	Expanded Light G1	270.325
+face	SFNS.ttf	.SFNS-ExpandedLightG2	.SF NS	Expanded Light G2	270.325
+face	SFNS.ttf	.SFNS-ExpandedLightG3	.SF NS	Expanded Light G3	270.325
+face	SFNS.ttf	.SFNS-ExpandedLightG4	.SF NS	Expanded Light G4	270.325
+face	SFNS.ttf	.SFNS-ExpandedRegularG1	.SF NS	Expanded Regular G1	410
+face	SFNS.ttf	.SFNS-ExpandedRegularG2	.SF NS	Expanded Regular G2	410
+face	SFNS.ttf	.SFNS-ExpandedRegularG3	.SF NS	Expanded Regular G3	410
+face	SFNS.ttf	.SFNS-ExpandedRegularG4	.SF NS	Expanded Regular G4	410
+face	SFNS.ttf	.SFNS-ExpandedMediumG1	.SF NS	Expanded Medium G1	540
+face	SFNS.ttf	.SFNS-ExpandedMediumG2	.SF NS	Expanded Medium G2	540
+face	SFNS.ttf	.SFNS-ExpandedMediumG3	.SF NS	Expanded Medium G3	540
+face	SFNS.ttf	.SFNS-ExpandedMediumG4	.SF NS	Expanded Medium G4	540
+face	SFNS.ttf	.SFNS-ExpandedSemiboldG1	.SF NS	Expanded Semibold G1	650
+face	SFNS.ttf	.SFNS-ExpandedSemiboldG2	.SF NS	Expanded Semibold G2	650
+face	SFNS.ttf	.SFNS-ExpandedSemiboldG3	.SF NS	Expanded Semibold G3	650
+face	SFNS.ttf	.SFNS-ExpandedSemiboldG4	.SF NS	Expanded Semibold G4	650
+face	SFNS.ttf	.SFNS-ExpandedBoldG1	.SF NS	Expanded Bold G1	760
+face	SFNS.ttf	.SFNS-ExpandedBoldG2	.SF NS	Expanded Bold G2	760
+face	SFNS.ttf	.SFNS-ExpandedBoldG3	.SF NS	Expanded Bold G3	760
+face	SFNS.ttf	.SFNS-ExpandedBoldG4	.SF NS	Expanded Bold G4	760
+face	SFNS.ttf	.SFNS-ExpandedHeavyG1	.SF NS	Expanded Heavy G1	870
+face	SFNS.ttf	.SFNS-ExpandedHeavyG2	.SF NS	Expanded Heavy G2	870
+face	SFNS.ttf	.SFNS-ExpandedHeavyG3	.SF NS	Expanded Heavy G3	870
+face	SFNS.ttf	.SFNS-ExpandedHeavyG4	.SF NS	Expanded Heavy G4	870
+face	SFNS.ttf	.SFNS-ExtraExpandedUltralightG1	.SF NS	Extra Expanded Ultralight G1	30.925
+face	SFNS.ttf	.SFNS-ExtraExpandedUltralightG2	.SF NS	Extra Expanded Ultralight G2	30.925
+face	SFNS.ttf	.SFNS-ExtraExpandedUltralightG3	.SF NS	Extra Expanded Ultralight G3	30.925
+face	SFNS.ttf	.SFNS-ExtraExpandedUltralightG4	.SF NS	Extra Expanded Ultralight G4	30.925
+face	SFNS.ttf	.SFNS-ExtraExpandedThinG1	.SF NS	Extra Expanded Thin G1	120.7
+face	SFNS.ttf	.SFNS-ExtraExpandedThinG2	.SF NS	Extra Expanded Thin G2	120.7
+face	SFNS.ttf	.SFNS-ExtraExpandedThinG3	.SF NS	Extra Expanded Thin G3	120.7
+face	SFNS.ttf	.SFNS-ExtraExpandedThinG4	.SF NS	Extra Expanded Thin G4	120.7
+face	SFNS.ttf	.SFNS-ExtraExpandedLightG1	.SF NS	Extra Expanded Light G1	270.325
+face	SFNS.ttf	.SFNS-ExtraExpandedLightG2	.SF NS	Extra Expanded Light G2	270.325
+face	SFNS.ttf	.SFNS-ExtraExpandedLightG3	.SF NS	Extra Expanded Light G3	270.325
+face	SFNS.ttf	.SFNS-ExtraExpandedLightG4	.SF NS	Extra Expanded Light G4	270.325
+face	SFNS.ttf	.SFNS-ExtraExpandedRegularG1	.SF NS	Extra Expanded Regular G1	410
+face	SFNS.ttf	.SFNS-ExtraExpandedRegularG2	.SF NS	Extra Expanded Regular G2	410
+face	SFNS.ttf	.SFNS-ExtraExpandedRegularG3	.SF NS	Extra Expanded Regular G3	410
+face	SFNS.ttf	.SFNS-ExtraExpandedRegularG4	.SF NS	Extra Expanded Regular G4	410
+face	SFNS.ttf	.SFNS-ExtraExpandedMediumG1	.SF NS	Extra Expanded Medium G1	540
+face	SFNS.ttf	.SFNS-ExtraExpandedMediumG2	.SF NS	Extra Expanded Medium G2	540
+face	SFNS.ttf	.SFNS-ExtraExpandedMediumG3	.SF NS	Extra Expanded Medium G3	540
+face	SFNS.ttf	.SFNS-ExtraExpandedMediumG4	.SF NS	Extra Expanded Medium G4	540
+face	SFNS.ttf	.SFNS-ExtraExpandedSemiboldG1	.SF NS	Extra Expanded Semibold G1	650
+face	SFNS.ttf	.SFNS-ExtraExpandedSemiboldG2	.SF NS	Extra Expanded Semibold G2	650
+face	SFNS.ttf	.SFNS-ExtraExpandedSemiboldG3	.SF NS	Extra Expanded Semibold G3	650
+face	SFNS.ttf	.SFNS-ExtraExpandedSemiboldG4	.SF NS	Extra Expanded Semibold G4	650
+face	SFNS.ttf	.SFNS-ExtraExpandedBoldG1	.SF NS	Extra Expanded Bold G1	760
+face	SFNS.ttf	.SFNS-ExtraExpandedBoldG2	.SF NS	Extra Expanded Bold G2	760
+face	SFNS.ttf	.SFNS-ExtraExpandedBoldG3	.SF NS	Extra Expanded Bold G3	760
+face	SFNS.ttf	.SFNS-ExtraExpandedBoldG4	.SF NS	Extra Expanded Bold G4	760
+face	SFNS.ttf	.SFNS-ExtraExpandedHeavyG1	.SF NS	Extra Expanded Heavy G1	870
+face	SFNS.ttf	.SFNS-ExtraExpandedHeavyG2	.SF NS	Extra Expanded Heavy G2	870
+face	SFNS.ttf	.SFNS-ExtraExpandedHeavyG3	.SF NS	Extra Expanded Heavy G3	870
+face	SFNS.ttf	.SFNS-ExtraExpandedHeavyG4	.SF NS	Extra Expanded Heavy G4	870
+face	SFNSItalic.ttf	.SFNS-UltralightItalic	.SF NS	Ultralight Italic	28.9299
+axis	SFNSItalic.ttf	opsz	17	28	28
+axis	SFNSItalic.ttf	YAXS	400	400	1000
+axis	SFNSItalic.ttf	wght	1	400	1000
+face	SFNSItalic.ttf	.SFNS-ThinItalic	.SF NS	Thin Italic	112.72
+face	SFNSItalic.ttf	.SFNS-LightItalic	.SF NS	Light Italic	276.31
+face	SFNSItalic.ttf	.SFNS-RegularItalic	.SF NS	Regular Italic	-1
+face	SFNSItalic.ttf	.SFNS-MediumItalic	.SF NS	Medium Italic	508
+face	SFNSItalic.ttf	.SFNS-SemiboldItalic	.SF NS	Semibold Italic	590.8
+face	SFNSItalic.ttf	.SFNS-BoldItalic	.SF NS	Bold Italic	700
+face	SFNSItalic.ttf	.SFNS-HeavyItalic	.SF NS	Heavy Italic	858.4
+face	SFNSItalic.ttf	.SFNS-BlackItalic	.SF NS	Black Italic	1000
+face	SFNSMono.ttf	.SFNSMono-Light	.SF NS Mono	Light	-1
+axis	SFNSMono.ttf	YAXS	294.673	294.673	900
+axis	SFNSMono.ttf	wght	294.673	294.673	900
+face	SFNSMono.ttf	.SFNSMono-Regular	.SF NS Mono	Regular	400
+face	SFNSMono.ttf	.SFNSMono-Medium	.SF NS Mono	Medium	483.535
+face	SFNSMono.ttf	.SFNSMono-Semibold	.SF NS Mono	Semibold	571.307
+face	SFNSMono.ttf	.SFNSMono-Bold	.SF NS Mono	Bold	683.293
+face	SFNSMono.ttf	.SFNSMono-Heavy	.SF NS Mono	Heavy	900
+face	SFNSMonoItalic.ttf	.SFNSMono-LightItalic	.SF NS Mono	Light Italic	-1
+axis	SFNSMonoItalic.ttf	YAXS	294.673	294.673	900
+axis	SFNSMonoItalic.ttf	wght	294.673	294.673	900
+face	SFNSMonoItalic.ttf	.SFNSMono-RegularItalic	.SF NS Mono	Regular Italic	400
+face	SFNSMonoItalic.ttf	.SFNSMono-MediumItalic	.SF NS Mono	Medium Italic	483.535
+face	SFNSMonoItalic.ttf	.SFNSMono-SemiboldItalic	.SF NS Mono	Semibold Italic	571.307
+face	SFNSMonoItalic.ttf	.SFNSMono-BoldItalic	.SF NS Mono	Bold Italic	683.293
+face	SFNSMonoItalic.ttf	.SFNSMono-HeavyItalic	.SF NS Mono	Heavy Italic	900
+face	SFNSRounded.ttf	.SFNSRounded-Ultrathin	.SF NS Rounded	Ultrathin	1
+axis	SFNSRounded.ttf	GRAD	400	400	1000
+axis	SFNSRounded.ttf	wght	1	400	1000
+face	SFNSRounded.ttf	.SFNSRounded-Ultralight	.SF NS Rounded	Ultralight	28.9299
+face	SFNSRounded.ttf	.SFNSRounded-Thin	.SF NS Rounded	Thin	112.72
+face	SFNSRounded.ttf	.SFNSRounded-Light	.SF NS Rounded	Light	276.31
+face	SFNSRounded.ttf	.SFNSRounded-Regular	.SF NS Rounded	Regular	-1
+face	SFNSRounded.ttf	.SFNSRounded-Medium	.SF NS Rounded	Medium	508
+face	SFNSRounded.ttf	.SFNSRounded-Semibold	.SF NS Rounded	Semibold	590.8
+face	SFNSRounded.ttf	.SFNSRounded-Bold	.SF NS Rounded	Bold	700
+face	SFNSRounded.ttf	.SFNSRounded-Heavy	.SF NS Rounded	Heavy	858.4
+face	SFNSRounded.ttf	.SFNSRounded-Black	.SF NS Rounded	Black	1000
+face	SFNSRounded.ttf	.SFNSRounded-UltrathinG1	.SF NS Rounded	Ultrathin G1	1
+face	SFNSRounded.ttf	.SFNSRounded-UltrathinG2	.SF NS Rounded	Ultrathin G2	1
+face	SFNSRounded.ttf	.SFNSRounded-UltrathinG3	.SF NS Rounded	Ultrathin G3	1
+face	SFNSRounded.ttf	.SFNSRounded-UltrathinG4	.SF NS Rounded	Ultrathin G4	1
+face	SFNSRounded.ttf	.SFNSRounded-UltralightG1	.SF NS Rounded	UltralightG1	28.9299
+face	SFNSRounded.ttf	.SFNSRounded-UltralightG2	.SF NS Rounded	UltralightG2	28.9299
+face	SFNSRounded.ttf	.SFNSRounded-UltralightG3	.SF NS Rounded	UltralightG3	28.9299
+face	SFNSRounded.ttf	.SFNSRounded-UltralightG4	.SF NS Rounded	UltralightG4	28.9299
+face	SFNSRounded.ttf	.SFNSRounded-ThinG1	.SF NS Rounded	Thin G1	112.72
+face	SFNSRounded.ttf	.SFNSRounded-ThinG2	.SF NS Rounded	Thin G2	112.72
+face	SFNSRounded.ttf	.SFNSRounded-ThinG3	.SF NS Rounded	Thin G3	112.72
+face	SFNSRounded.ttf	.SFNSRounded-ThinG4	.SF NS Rounded	Thin G4	112.72
+face	SFNSRounded.ttf	.SFNSRounded-LightG1	.SF NS Rounded	Light G1	276.31
+face	SFNSRounded.ttf	.SFNSRounded-LightG2	.SF NS Rounded	Light G2	276.31
+face	SFNSRounded.ttf	.SFNSRounded-LightG3	.SF NS Rounded	Light G3	276.31
+face	SFNSRounded.ttf	.SFNSRounded-LightG4	.SF NS Rounded	Light G4	276.31
+face	SFNSRounded.ttf	.SFNSRounded-RegularG1	.SF NS Rounded	Regular G1	-1
+face	SFNSRounded.ttf	.SFNSRounded-RegularG2	.SF NS Rounded	Regular G2	-1
+face	SFNSRounded.ttf	.SFNSRounded-RegularG3	.SF NS Rounded	Regular G3	-1
+face	SFNSRounded.ttf	.SFNSRounded-RegularG4	.SF NS Rounded	Regular G4	-1
+face	SFNSRounded.ttf	.SFNSRounded-MediumG1	.SF NS Rounded	Medium G1	508
+face	SFNSRounded.ttf	.SFNSRounded-MediumG2	.SF NS Rounded	Medium G2	508
+face	SFNSRounded.ttf	.SFNSRounded-MediumG3	.SF NS Rounded	Medium G3	508
+face	SFNSRounded.ttf	.SFNSRounded-MediumG4	.SF NS Rounded	Medium G4	508
+face	SFNSRounded.ttf	.SFNSRounded-SemiboldG1	.SF NS Rounded	Semibold G1	590.8
+face	SFNSRounded.ttf	.SFNSRounded-SemiboldG2	.SF NS Rounded	Semibold G2	590.8
+face	SFNSRounded.ttf	.SFNSRounded-SemiboldG3	.SF NS Rounded	Semibold G3	590.8
+face	SFNSRounded.ttf	.SFNSRounded-SemiboldG4	.SF NS Rounded	Semibold G4	590.8
+face	SFNSRounded.ttf	.SFNSRounded-BoldG1	.SF NS Rounded	Bold G1	700
+face	SFNSRounded.ttf	.SFNSRounded-BoldG2	.SF NS Rounded	Bold G2	700
+face	SFNSRounded.ttf	.SFNSRounded-BoldG3	.SF NS Rounded	Bold G3	700
+face	SFNSRounded.ttf	.SFNSRounded-BoldG4	.SF NS Rounded	Bold G4	700
+face	SFNSRounded.ttf	.SFNSRounded-HeavyG1	.SF NS Rounded	Heavy G1	858.4
+face	SFNSRounded.ttf	.SFNSRounded-HeavyG2	.SF NS Rounded	Heavy G2	858.4
+face	SFNSRounded.ttf	.SFNSRounded-HeavyG3	.SF NS Rounded	Heavy G3	858.4
+face	SFNSRounded.ttf	.SFNSRounded-HeavyG4	.SF NS Rounded	Heavy G4	858.4
+face	NewYork.ttf	.NewYork-Regular	.New York	Regular	-1
+axis	NewYork.ttf	opsz	12	256	256
+axis	NewYork.ttf	wght	400	400	1000
+axis	NewYork.ttf	GRAD	0	0	1
+face	NewYork.ttf	.NewYork-RegularG1	.New York	Regular G1	-1
+face	NewYork.ttf	.NewYork-RegularG2	.New York	Regular G2	-1
+face	NewYork.ttf	.NewYork-RegularG3	.New York	Regular G3	-1
+face	NewYork.ttf	.NewYork-RegularG4	.New York	Regular G4	-1
+face	NewYork.ttf	.NewYork-Medium	.New York	Medium	496
+face	NewYork.ttf	.NewYork-Semibold	.New York	Semibold	568
+face	NewYork.ttf	.NewYork-Bold	.New York	Bold	674
+face	NewYork.ttf	.NewYork-BoldG1	.New York	Bold G1	674
+face	NewYork.ttf	.NewYork-BoldG2	.New York	Bold G2	674
+face	NewYork.ttf	.NewYork-BoldG3	.New York	Bold G3	674
+face	NewYork.ttf	.NewYork-BoldG4	.New York	Bold G4	674
+face	NewYork.ttf	.NewYork-Heavy	.New York	Heavy	810
+face	NewYork.ttf	.NewYork-Black	.New York	Black	934
+face	NewYorkItalic.ttf	.NewYork-RegularItalic	.New York	Regular Italic	-1
+axis	NewYorkItalic.ttf	opsz	12	256	256
+axis	NewYorkItalic.ttf	wght	400	400	1000
+axis	NewYorkItalic.ttf	GRAD	0	0	1
+face	NewYorkItalic.ttf	.NewYork-RegularItalicG1	.New York	Regular Italic G1	-1
+face	NewYorkItalic.ttf	.NewYork-RegularItalicG2	.New York	Regular Italic G2	-1
+face	NewYorkItalic.ttf	.NewYork-RegularItalicG3	.New York	Regular Italic G3	-1
+face	NewYorkItalic.ttf	.NewYork-RegularItalicG4	.New York	Regular Italic G4	-1
+face	NewYorkItalic.ttf	.NewYork-MediumItalic	.New York	Medium Italic	496
+face	NewYorkItalic.ttf	.NewYork-SemiboldItalic	.New York	Semibold Italic	568
+face	NewYorkItalic.ttf	.NewYork-BoldItalic	.New York	Bold Italic	674
+face	NewYorkItalic.ttf	.NewYork-BoldItalicG1	.New York	Bold Italic G1	674
+face	NewYorkItalic.ttf	.NewYork-BoldItalicG2	.New York	Bold Italic G2	674
+face	NewYorkItalic.ttf	.NewYork-BoldItalicG3	.New York	Bold Italic G3	674
+face	NewYorkItalic.ttf	.NewYork-BoldItalicG4	.New York	Bold Italic G4	674
+face	NewYorkItalic.ttf	.NewYork-HeavyItalic	.New York	Heavy Italic	810
+face	NewYorkItalic.ttf	.NewYork-BlackItalic	.New York	Black Italic	934
+face	Menlo.ttc	Menlo-Regular	Menlo	Regular	-1
+face	Menlo.ttc	Menlo-Bold	Menlo	Bold	-1
+face	Menlo.ttc	Menlo-Italic	Menlo	Italic	-1
+face	Menlo.ttc	Menlo-BoldItalic	Menlo	Bold Italic	-1
+face	Monaco.ttf	Monaco	Monaco	Regular	-1
+face	Helvetica.ttc	Helvetica	Helvetica	Regular	-1
+face	Helvetica.ttc	Helvetica-Bold	Helvetica	Bold	-1
+face	Helvetica.ttc	Helvetica-Oblique	Helvetica	Oblique	-1
+face	Helvetica.ttc	Helvetica-BoldOblique	Helvetica	Bold Oblique	-1
+face	Helvetica.ttc	Helvetica-Light	Helvetica	Light	-1
+face	Helvetica.ttc	Helvetica-LightOblique	Helvetica	Light Oblique	-1
+face	HelveticaNeue.ttc	HelveticaNeue	Helvetica Neue	Regular	-1
+face	HelveticaNeue.ttc	HelveticaNeue-Bold	Helvetica Neue	Bold	-1
+face	HelveticaNeue.ttc	HelveticaNeue-Italic	Helvetica Neue	Italic	-1
+face	HelveticaNeue.ttc	HelveticaNeue-BoldItalic	Helvetica Neue	Bold Italic	-1
+face	HelveticaNeue.ttc	HelveticaNeue-CondensedBold	Helvetica Neue	Condensed Bold	-1
+face	HelveticaNeue.ttc	HelveticaNeue-UltraLight	Helvetica Neue	UltraLight	-1
+face	HelveticaNeue.ttc	HelveticaNeue-UltraLightItalic	Helvetica Neue	UltraLight Italic	-1
+face	HelveticaNeue.ttc	HelveticaNeue-Light	Helvetica Neue	Light	-1
+face	HelveticaNeue.ttc	HelveticaNeue-LightItalic	Helvetica Neue	Light Italic	-1
+face	HelveticaNeue.ttc	HelveticaNeue-CondensedBlack	Helvetica Neue	Condensed Black	-1
+face	HelveticaNeue.ttc	HelveticaNeue-Medium	Helvetica Neue	Medium	-1
+face	HelveticaNeue.ttc	HelveticaNeue-MediumItalic	Helvetica Neue	Medium Italic	-1
+face	HelveticaNeue.ttc	HelveticaNeue-Thin	Helvetica Neue	Thin	-1
+face	HelveticaNeue.ttc	HelveticaNeue-ThinItalic	Helvetica Neue	Thin Italic	-1
+face	Times.ttc	Times-Roman	Times	Regular	-1
+face	Times.ttc	Times-Bold	Times	Bold	-1
+face	Times.ttc	Times-Italic	Times	Italic	-1
+face	Times.ttc	Times-BoldItalic	Times	Bold Italic	-1
+face	Courier.ttc	Courier	Courier	Regular	-1
+face	Courier.ttc	Courier-Bold	Courier	Bold	-1
+face	Courier.ttc	Courier-Oblique	Courier	Oblique	-1
+face	Courier.ttc	Courier-BoldOblique	Courier	Bold Oblique	-1
+face	LucidaGrande.ttc	LucidaGrande	Lucida Grande	Regular	-1
+face	LucidaGrande.ttc	LucidaGrande-Bold	Lucida Grande	Bold	-1
+face	LucidaGrande.ttc	.LucidaGrandeUI	.Lucida Grande UI	Regular	-1
+face	LucidaGrande.ttc	.LucidaGrandeUI-Bold	.Lucida Grande UI	Bold	-1
+face	Geneva.ttf	Geneva	Geneva	Regular	-1
+face	Keyboard.ttf	.Keyboard	.Keyboard	Regular	-1
+face	SFArabic.ttf	.SFArabic-Ultralight	.SF Arabic	Ultralight	1
+axis	SFArabic.ttf	wght	1	400	1000
+axis	SFArabic.ttf	opsz	17	28	80
+face	SFArabic.ttf	.SFArabic-Thin	.SF Arabic	Thin	100.75
+face	SFArabic.ttf	.SFArabic-Light	.SF Arabic	Light	267
+face	SFArabic.ttf	.SFArabic-Regular	.SF Arabic	Regular	-1
+face	SFArabic.ttf	.SFArabic-Medium	.SF Arabic	Medium	511.111
+face	SFArabic.ttf	.SFArabic-Semibold	.SF Arabic	Semibold	622.222
+face	SFArabic.ttf	.SFArabic-Bold	.SF Arabic	Bold	711.111
+face	SFArabic.ttf	.SFArabic-Heavy	.SF Arabic	Heavy	844.444
+face	SFArabic.ttf	.SFArabic-Black	.SF Arabic	Black	1000
+face	SFHebrew.ttf	.SFHebrew-Ultralight	.SF Hebrew	Ultralight	30.925
+axis	SFHebrew.ttf	wght	1	400	1000
+axis	SFHebrew.ttf	opsz	17	28	28
+face	SFHebrew.ttf	.SFHebrew-Thin	.SF Hebrew	Thin	110.725
+face	SFHebrew.ttf	.SFHebrew-Light	.SF Hebrew	Light	274.315
+face	SFHebrew.ttf	.SFHebrew-Regular	.SF Hebrew	Regular	-1
+face	SFHebrew.ttf	.SFHebrew-Medium	.SF Hebrew	Medium	510
+face	SFHebrew.ttf	.SFHebrew-Semibold	.SF Hebrew	Semibold	590
+face	SFHebrew.ttf	.SFHebrew-Bold	.SF Hebrew	Bold	700
+face	SFHebrew.ttf	.SFHebrew-Heavy	.SF Hebrew	Heavy	860
+face	SFHebrew.ttf	.SFHebrew-Black	.SF Hebrew	Black	1000
+face	ThonburiUI.ttc	.ThonburiUI-Light	.ThonburiUI	Light	300
+axis	ThonburiUI.ttc	wght	300	400	700
+face	ThonburiUI.ttc	.ThonburiUI-Regular	.ThonburiUI	Regular	-1
+face	ThonburiUI.ttc	.ThonburiUI-Bold	.ThonburiUI	Bold	700
+face	ThonburiUI.ttc	.ThonburiUIWatch-Light	.ThonburiUIWatch	Light	300
+face	ThonburiUI.ttc	.ThonburiUIWatch-Regular	.ThonburiUIWatch	Regular	-1
+face	ThonburiUI.ttc	.ThonburiUIWatch-Bold	.ThonburiUIWatch	Bold	700
+face	SFIndia.ttc	.SFBangla-Ultralight	.SF Bangla	Ultralight	30.925
+axis	SFIndia.ttc	opsz	17	28	28
+axis	SFIndia.ttc	wght	1	400	1000
+face	SFIndia.ttc	.SFBangla-Thin	.SF Bangla	Thin	110.725
+face	SFIndia.ttc	.SFBangla-Light	.SF Bangla	Light	274.315
+face	SFIndia.ttc	.SFBangla-Regular	.SF Bangla	Regular	-1
+face	SFIndia.ttc	.SFBangla-Medium	.SF Bangla	Medium	510
+face	SFIndia.ttc	.SFBangla-Semibold	.SF Bangla	Semibold	590
+face	SFIndia.ttc	.SFBangla-Bold	.SF Bangla	Bold	700
+face	SFIndia.ttc	.SFBangla-Heavy	.SF Bangla	Heavy	860
+face	SFIndia.ttc	.SFBangla-Black	.SF Bangla	Black	1000
+face	SFIndia.ttc	.SFDevanagari-Ultralight	.SF Devanagari	Ultralight	30.925
+face	SFIndia.ttc	.SFDevanagari-Thin	.SF Devanagari	Thin	110.725
+face	SFIndia.ttc	.SFDevanagari-Light	.SF Devanagari	Light	274.315
+face	SFIndia.ttc	.SFDevanagari-Regular	.SF Devanagari	Regular	-1
+face	SFIndia.ttc	.SFDevanagari-Medium	.SF Devanagari	Medium	510
+face	SFIndia.ttc	.SFDevanagari-Semibold	.SF Devanagari	Semibold	590
+face	SFIndia.ttc	.SFDevanagari-Bold	.SF Devanagari	Bold	700
+face	SFIndia.ttc	.SFDevanagari-Heavy	.SF Devanagari	Heavy	860
+face	SFIndia.ttc	.SFDevanagari-Black	.SF Devanagari	Black	1000
+face	SFIndia.ttc	.SFGujarati-Ultralight	.SF Gujarati	Ultralight	30.925
+face	SFIndia.ttc	.SFGujarati-Thin	.SF Gujarati	Thin	110.725
+face	SFIndia.ttc	.SFGujarati-Light	.SF Gujarati	Light	274.315
+face	SFIndia.ttc	.SFGujarati-Regular	.SF Gujarati	Regular	-1
+face	SFIndia.ttc	.SFGujarati-Medium	.SF Gujarati	Medium	510
+face	SFIndia.ttc	.SFGujarati-Semibold	.SF Gujarati	Semibold	590
+face	SFIndia.ttc	.SFGujarati-Bold	.SF Gujarati	Bold	700
+face	SFIndia.ttc	.SFGujarati-Heavy	.SF Gujarati	Heavy	860
+face	SFIndia.ttc	.SFGujarati-Black	.SF Gujarati	Black	1000
+face	SFIndia.ttc	.SFGurmukhi-Ultralight	.SF Gurmukhi	Ultralight	30.925
+face	SFIndia.ttc	.SFGurmukhi-Thin	.SF Gurmukhi	Thin	110.725
+face	SFIndia.ttc	.SFGurmukhi-Light	.SF Gurmukhi	Light	274.315
+face	SFIndia.ttc	.SFGurmukhi-Regular	.SF Gurmukhi	Regular	-1
+face	SFIndia.ttc	.SFGurmukhi-Medium	.SF Gurmukhi	Medium	510
+face	SFIndia.ttc	.SFGurmukhi-Semibold	.SF Gurmukhi	Semibold	590
+face	SFIndia.ttc	.SFGurmukhi-Bold	.SF Gurmukhi	Bold	700
+face	SFIndia.ttc	.SFGurmukhi-Heavy	.SF Gurmukhi	Heavy	860
+face	SFIndia.ttc	.SFGurmukhi-Black	.SF Gurmukhi	Black	1000
+face	SFIndia.ttc	.SFKannada-Ultralight	.SF Kannada	Ultralight	30.925
+face	SFIndia.ttc	.SFKannada-Thin	.SF Kannada	Thin	110.725
+face	SFIndia.ttc	.SFKannada-Light	.SF Kannada	Light	274.315
+face	SFIndia.ttc	.SFKannada-Regular	.SF Kannada	Regular	-1
+face	SFIndia.ttc	.SFKannada-Medium	.SF Kannada	Medium	510
+face	SFIndia.ttc	.SFKannada-Semibold	.SF Kannada	Semibold	590
+face	SFIndia.ttc	.SFKannada-Bold	.SF Kannada	Bold	700
+face	SFIndia.ttc	.SFKannada-Heavy	.SF Kannada	Heavy	860
+face	SFIndia.ttc	.SFKannada-Black	.SF Kannada	Black	1000
+face	SFIndia.ttc	.SFMalayalam-Ultralight	.SF Malayalam	Ultralight	30.925
+face	SFIndia.ttc	.SFMalayalam-Thin	.SF Malayalam	Thin	110.725
+face	SFIndia.ttc	.SFMalayalam-Light	.SF Malayalam	Light	274.315
+face	SFIndia.ttc	.SFMalayalam-Regular	.SF Malayalam	Regular	-1
+face	SFIndia.ttc	.SFMalayalam-Medium	.SF Malayalam	Medium	510
+face	SFIndia.ttc	.SFMalayalam-Semibold	.SF Malayalam	Semibold	590
+face	SFIndia.ttc	.SFMalayalam-Bold	.SF Malayalam	Bold	700
+face	SFIndia.ttc	.SFMalayalam-Heavy	.SF Malayalam	Heavy	860
+face	SFIndia.ttc	.SFMalayalam-Black	.SF Malayalam	Black	1000
+face	SFIndia.ttc	.SFOdia-Ultralight	.SF Odia	Ultralight	30.925
+face	SFIndia.ttc	.SFOdia-Thin	.SF Odia	Thin	110.725
+face	SFIndia.ttc	.SFOdia-Light	.SF Odia	Light	274.315
+face	SFIndia.ttc	.SFOdia-Regular	.SF Odia	Regular	-1
+face	SFIndia.ttc	.SFOdia-Medium	.SF Odia	Medium	510
+face	SFIndia.ttc	.SFOdia-Semibold	.SF Odia	Semibold	590
+face	SFIndia.ttc	.SFOdia-Bold	.SF Odia	Bold	700
+face	SFIndia.ttc	.SFOdia-Heavy	.SF Odia	Heavy	860
+face	SFIndia.ttc	.SFOdia-Black	.SF Odia	Black	1000
+face	SFIndia.ttc	.SFTamil-Ultralight	.SF Tamil	Ultralight	30.925
+face	SFIndia.ttc	.SFTamil-Thin	.SF Tamil	Thin	110.725
+face	SFIndia.ttc	.SFTamil-Light	.SF Tamil	Light	274.315
+face	SFIndia.ttc	.SFTamil-Regular	.SF Tamil	Regular	-1
+face	SFIndia.ttc	.SFTamil-Medium	.SF Tamil	Medium	510
+face	SFIndia.ttc	.SFTamil-Semibold	.SF Tamil	Semibold	590
+face	SFIndia.ttc	.SFTamil-Bold	.SF Tamil	Bold	700
+face	SFIndia.ttc	.SFTamil-Heavy	.SF Tamil	Heavy	860
+face	SFIndia.ttc	.SFTamil-Black	.SF Tamil	Black	1000
+face	SFIndia.ttc	.SFTelugu-Ultralight	.SF Telugu	Ultralight	30.925
+face	SFIndia.ttc	.SFTelugu-Thin	.SF Telugu	Thin	110.725
+face	SFIndia.ttc	.SFTelugu-Light	.SF Telugu	Light	274.315
+face	SFIndia.ttc	.SFTelugu-Regular	.SF Telugu	Regular	-1
+face	SFIndia.ttc	.SFTelugu-Medium	.SF Telugu	Medium	510
+face	SFIndia.ttc	.SFTelugu-Semibold	.SF Telugu	Semibold	590
+face	SFIndia.ttc	.SFTelugu-Bold	.SF Telugu	Bold	700
+face	SFIndia.ttc	.SFTelugu-Heavy	.SF Telugu	Heavy	860
+face	SFIndia.ttc	.SFTelugu-Black	.SF Telugu	Black	1000
+face	LastResort.otf	LastResort	.LastResort	Regular	-1
+face	Supplemental/Times New Roman.ttf	TimesNewRomanPSMT	Times New Roman	Regular	-1
+face	Supplemental/Times New Roman Bold.ttf	TimesNewRomanPS-BoldMT	Times New Roman	Bold	-1
+face	Supplemental/Times New Roman Italic.ttf	TimesNewRomanPS-ItalicMT	Times New Roman	Italic	-1
+face	Supplemental/Times New Roman Bold Italic.ttf	TimesNewRomanPS-BoldItalicMT	Times New Roman	Bold Italic	-1
+face	Supplemental/Arial.ttf	ArialMT	Arial	Regular	-1
+face	Supplemental/Arial Bold.ttf	Arial-BoldMT	Arial	Bold	-1
+face	Supplemental/Arial Italic.ttf	Arial-ItalicMT	Arial	Italic	-1
+face	Supplemental/Arial Bold Italic.ttf	Arial-BoldItalicMT	Arial	Bold Italic	-1
+face	Supplemental/Courier New.ttf	CourierNewPSMT	Courier New	Regular	-1
+face	Supplemental/Courier New Bold.ttf	CourierNewPS-BoldMT	Courier New	Bold	-1
+face	Supplemental/Courier New Italic.ttf	CourierNewPS-ItalicMT	Courier New	Italic	-1
+face	Supplemental/Courier New Bold Italic.ttf	CourierNewPS-BoldItalicMT	Courier New	Bold Italic	-1
+face	Supplemental/Charter.ttc	Charter-Roman	Charter	Roman	-1
+face	Supplemental/Charter.ttc	Charter-Italic	Charter	Italic	-1
+face	Supplemental/Charter.ttc	Charter-BoldItalic	Charter	Bold Italic	-1
+face	Supplemental/Charter.ttc	Charter-Bold	Charter	Bold	-1
+face	Supplemental/Charter.ttc	Charter-BlackItalic	Charter	Black Italic	-1
+face	Supplemental/Charter.ttc	Charter-Black	Charter	Black	-1
+face	Supplemental/Georgia.ttf	Georgia	Georgia	Regular	-1
+face	Supplemental/Georgia Bold.ttf	Georgia-Bold	Georgia	Bold	-1
+face	Supplemental/Georgia Italic.ttf	Georgia-Italic	Georgia	Italic	-1
+face	Supplemental/Georgia Bold Italic.ttf	Georgia-BoldItalic	Georgia	Bold Italic	-1
+face	Supplemental/Verdana.ttf	Verdana	Verdana	Regular	-1
+face	Supplemental/Verdana Bold.ttf	Verdana-Bold	Verdana	Bold	-1
+face	Supplemental/Verdana Italic.ttf	Verdana-Italic	Verdana	Italic	-1
+face	Supplemental/Verdana Bold Italic.ttf	Verdana-BoldItalic	Verdana	Bold Italic	-1

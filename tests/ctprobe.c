@@ -30,7 +30,10 @@ static void show(const char *label, CTFontRef f)
 {
     if (!f) { printf("%s -> (null)\n", label); return; }
     CFStringRef fam = CTFontCopyFamilyName(f), ps = CTFontCopyPostScriptName(f), full = CTFontCopyFullName(f);
-    printf("%s -> ps=%s family=%s full=%s file=%s\n", label, S(ps), S(fam), S(full), path_of(f));
+    /* what was really loaded: the glyph count and the copyright line come from the file itself, not from the registry */
+    CFStringRef who = CTFontCopyName(f, kCTFontCopyrightNameKey);
+    printf("%s -> ps=%s family=%s full=%s file=%s glyphs=%ld by=%.40s\n", label, S(ps), S(fam), S(full), path_of(f), (long)CTFontGetGlyphCount(f), S(who));
+    if (who) CFRelease(who);
     CFRelease(fam); CFRelease(ps); CFRelease(full);
 }
 
@@ -39,7 +42,7 @@ static const char *NAMES[] = {
     ".SFNSMono-Regular", "SF Pro", "SF Pro Text", "SF Pro Display", "SF Pro Rounded", "SF Mono", "SFProText-Regular", "SFProDisplay-Bold",
     "SFMono-Regular", "San Francisco", "System Font", "Menlo", "Menlo-Regular", "Menlo-Bold", "Monaco", "New York", ".New York", ".NewYork-Regular",
     "NewYork", "Helvetica", "Helvetica-Bold", "Helvetica Neue", "HelveticaNeue", "Times", "Times New Roman", "Courier", "Courier New",
-    "Lucida Grande", "LucidaGrande", "Geneva", "Arial", "Charter", "Georgia", "Apple Color Emoji", "PingFang SC", "No Such Font At All", NULL };
+    "Lucida Grande", "LucidaGrande", "Geneva", "Arial", "Charter", "Georgia", "Apple Color Emoji", "PingFang SC", "Bucharest UI", "Bucharest Serif", "BucharestMono-Bold", "Bucharest Universal", "No Such Font At All", NULL };
 
 static void names(void)
 {

@@ -1,0 +1,32 @@
+name: fonts
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install fonttools
+      - name: upstream files match SOURCES.tsv
+        run: python3 scripts/fetch-upstream.py --check
+      - name: build the image layout
+        run: python3 scripts/install.py "$PWD/root"
+      - name: check the family and the compatibility set
+        run: |
+          python3 scripts/check-bucharest.py root/Library/Fonts
+          python3 scripts/check-compat.py root/System/Library/Fonts
+          tar -cf fonts-root.tar root
+      - uses: actions/upload-artifact@v4
+        with: { name: fonts-root, path: fonts-root.tar }
+  coretext:
+    needs: build
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: fonts-root }
+      - name: Apple's CoreText reads every font and finds every face
+        run: |
+          tar -xf fonts-root.tar
+          sh tests/coretext.sh root/System/Library/Fonts root/Library/Fonts
