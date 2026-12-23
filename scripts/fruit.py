@@ -1,33 +1,36 @@
-"""fruit.py: the two glyphs pearOS draws itself (SPDX-License-Identifier: BSD-2-Clause).
+"""fruit.py: the pear and the apple of pearOS (SPDX-License-Identifier: BSD-2-Clause for this script).
 
-U+E9EA  the pear of pearOS (typed with Option-Shift-K on our keyboard layouts)
+U+E9EA  the pear: the pearOS logo, the owner's own artwork (artwork/pear-logo.svg, PROVENANCE.md).  Its outline is taken from that file as it is, only scaled and moved:
+        the same silhouette in every weight and family.  It is slanted only in an italic font that slants its other symbols.
 U+F8FF  an apple, the fruit, so that Mac documents that use this private code point still show an apple.  It is a plain apple with a stem and a leaf and no
         bite: it is NOT Apple's logo (their trademark), and no outline of an Apple font was looked at or copied.
 
-The drawings are the cubic curves below (1000 units per em, x = 0 in the middle), turned into quadratic TrueType curves with a fixed number of points, so that every
+The apple is the cubic curves below (1000 units per em, x = 0 in the middle), turned into quadratic TrueType curves with a fixed number of points, so that every
 weight has the same points: a static font gets the outline of its weight, a variable font gets one default outline and `gvar` deltas to the ends of its `wght` axis.
-An italic font gets the same outline slanted by its italic angle.  The result depends only on these numbers (reproducible)."""
-import math
+An italic font gets the apple slanted by its italic angle.  The result depends only on these numbers and on the SVG file (reproducible)."""
+import math, os
 from fontTools.ttLib.tables._g_l_y_f import Glyph, GlyphCoordinates
 from fontTools.ttLib.tables.TupleVariation import TupleVariation
-from fontTools.ttLib.tables import otTables
+from fontTools.pens.areaPen import AreaPen
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.cu2quPen import Cu2QuPen
+from fontTools.pens.recordingPen import RecordingPen
+from fontTools.pens.reverseContourPen import ReverseContourPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.svgLib import SVGPath
 
 PEAR = 0xE9EA
 APPLE = 0xF8FF
 ADVANCE, ADVANCE_MONO, MONO_SCALE = 700, 600, 0.90
+LOGO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'artwork', 'pear-logo.svg')
+LOGO_BOTTOM, LOGO_TOP = -10, 775          # where the logo stands, as high as the apple with its leaf (1000 units per em)
 
 # right half of a fruit body, from the dip at the top clockwise to the middle of the bottom: cubic segments (p0, c1, c2, p3); the left half is its mirror image
 APPLE_HALF = (((0, 525), (55, 590), (110, 602), (165, 602)),
               ((165, 602), (255, 602), (295, 500), (295, 370)),
               ((295, 370), (295, 185), (200, -10), (118, -10)),
               ((118, -10), (75, -10), (45, 18), (0, 18)))
-PEAR_HALF = (((0, 590), (70, 590), (115, 555), (120, 480)),
-             ((120, 480), (125, 415), (130, 390), (170, 340)),
-             ((170, 340), (230, 265), (285, 225), (285, 145)),
-             ((285, 145), (285, 45), (195, -12), (95, -12)),
-             ((95, -12), (55, -12), (30, 5), (0, 5)))
-
-
 def _body(half, t):
     """the whole body at weight t (0 = Thin, 1 = Black): a little wider when bolder"""
     k = 1.0 + 0.04 * t
@@ -59,8 +62,6 @@ def contours(code, weight):
     t = max(0.0, (weight - 100) / 800.0)
     if code == APPLE:
         return [_body(APPLE_HALF, t), _stem(485, t), _leaf(640, t)]
-    if code == PEAR:
-        return [_body(PEAR_HALF, t), _stem(555, t), _leaf(668, t)]
     raise ValueError(code)
 
 
@@ -88,6 +89,47 @@ def _points(code, weight, upem, mono, angle):
                 add(((3 * (q1[0] + q2[0]) - q0[0] - q3[0]) / 4.0, (3 * (q1[1] + q2[1]) - q0[1] - q3[1]) / 4.0), False)
         ends.append(len(pts) - 1)
     return pts, flags, ends
+
+
+def _slants_symbols(font):
+    """True when the italic font draws its own symbols slanted (Inter does, JetBrains Mono and Source Serif do not)"""
+    if not font['post'].italicAngle:
+        return False
+    cmap, glyf = font.getBestCmap(), font['glyf']
+    for code in (0x25A0, 0x2318, 0x25CF, 0x25CA, 0x2212):  # black square, command key, black circle, lozenge, minus
+        if code not in cmap:
+            continue
+        pts = glyf[cmap[code]].getCoordinates(glyf)[0]
+        if len(pts):
+            lo, hi = min(y for _, y in pts), max(y for _, y in pts)
+            left = lambda level: min(x for x, y in pts if y == level)
+            return abs(left(hi) - left(lo)) > font['head'].unitsPerEm * 0.01
+    return True
+
+
+def _logo(upem, mono, slant_angle):
+    """the pearOS logo as a TrueType glyph: the path of the SVG, scaled so that it is LOGO_TOP - LOGO_BOTTOM high, centred in the advance"""
+    path = SVGPath(LOGO)
+    box = BoundsPen(None)
+    path.draw(box)
+    x0, y0, x1, y1 = box.bounds                            # SVG units, y down
+    unit = upem / 1000.0 * (MONO_SCALE if mono else 1.0)
+    k = (LOGO_TOP - LOGO_BOTTOM) * unit / (y1 - y0)
+    slant = math.tan(math.radians(-slant_angle))
+    centre = (ADVANCE_MONO if mono else ADVANCE) * upem / 2000.0
+    bottom = LOGO_BOTTOM * unit
+    dx = centre - k * (x0 + x1) / 2.0 - slant * (360 * unit - bottom - k * y1)
+    matrix = (k, 0, -slant * k, -k, dx, bottom + k * y1)   # flips y; the shear turns around y = 360, like the apple
+    area = AreaPen()
+    path.draw(TransformPen(area, matrix))
+    pen = TTGlyphPen(None)
+    quad = Cu2QuPen(pen, max_err=upem / 2000.0, reverse_direction=False)
+    # TrueType contours run clockwise (negative area)
+    target = ReverseContourPen(quad) if area.value > 0 else quad
+    path.draw(TransformPen(target, matrix))
+    g = pen.glyph()
+    g.recalcBounds(None)
+    return g
 
 
 def _glyph(code, weight, upem, mono, angle):
@@ -131,14 +173,17 @@ def add_fruits(font, weight=None):
     hvar = font['HVAR'].table if 'HVAR' in font else None
     glyf.glyphs, hmtx.metrics    # the same for these two
     added = []
+    slanted = _slants_symbols(font)
     for code in (PEAR, APPLE):
         name = 'uni%04X.pearos' % code
-        g = _glyph(code, base, upem, mono, angle)
+        g = _logo(upem, mono, angle if slanted else 0) if code == PEAR else _glyph(code, base, upem, mono, angle)
         order.append(name)
         glyf.glyphs[name] = g
         hmtx.metrics[name] = (round((ADVANCE_MONO if mono else ADVANCE) * upem / 1000.0), g.xMin)
         added.append((code, name))
-        if gvar is not None:
+        if gvar is not None and code == PEAR:
+            gvar.variations[name] = []          # the logo is the same at every weight
+        elif gvar is not None:
             tuples = []
             d0 = _points(code, base, upem, mono, angle)[0]
             if wght:
