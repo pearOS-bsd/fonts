@@ -107,7 +107,7 @@ static int render(const char *out, const char *dir)
     static const char *style[][2] = { { "Thin", "ExtraLight" }, { "Light", "Light" }, { "Regular", "Regular" }, { "SemiBold", "Semibold" },
                                       { "Bold", "Bold" }, { "Black", "Black" }, { "Italic", "It" } };
     static const char *names[] = { "system", "emphasized", "Menlo-Regular", "Helvetica", "Times-Roman" };
-    int w = 1180, rows = 11, rh = 76, h = rows * rh + 30, missing = 0;
+    int w = 1180, rows = 11, rh = 76, h = rows * rh + 30, missing = 0, others = 0;
     CGColorSpaceRef cs = CGColorSpaceCreateDeviceRGB();
     unsigned char *px = malloc((size_t)w * h * 4);
     memset(px, 255, (size_t)w * h * 4);
@@ -147,7 +147,7 @@ static int render(const char *out, const char *dir)
         CFStringRef t = CFStringCreateWithCharacters(NULL, line, sizeof line / sizeof *line);
         CTFontRef small = CTFontCreateCopyWithAttributes(f, 26, NULL, NULL);
         text(c, small, t, 340, y + 6);
-        if (!drawn(f, PEAR) || !drawn(f, APPLE)) missing++;
+        if (!drawn(f, PEAR) || !drawn(f, APPLE)) others++;          /* expected on a Mac: these names are Apple's fonts there */
         CFRelease(small); CFRelease(t); CFRelease(f); CFRelease(s);
     }
     FILE *o = fopen(out, "wb");
@@ -155,7 +155,7 @@ static int render(const char *out, const char *dir)
     fprintf(o, "P6\n%d %d\n255\n", w, h);
     for (int i = 0; i < w * h; i++) fwrite(px + i * 4, 1, 3, o);
     fclose(o);
-    printf("%s written, %d faces without the glyphs\n", out, missing);
+    printf("%s written; without the glyphs: %d faces of the family, %d of the 5 fonts asked for by name\n", out, missing, others);
     return missing != 0;
 }
 
