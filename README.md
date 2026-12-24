@@ -38,3 +38,7 @@ Apple's CoreText (from the dyld cache) asks for fixed file paths and PostScript 
 
 ## Licence
 Each font keeps its upstream licence (SIL OFL 1.1). The scripts and documents of this repository: BSD-2-Clause.
+
+## Trademark
+
+The pear glyph (U+E9EA) is the pearOS logo: see [TRADEMARK.md](TRADEMARK.md).
