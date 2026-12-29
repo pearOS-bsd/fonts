@@ -8,11 +8,11 @@ got = {}
 for line in open(sys.argv[1]):
     c = line.rstrip('\n').split('\t')
     if c[0] == 'scan' and c[2] in FILLED:
-        got.setdefault(c[2], []).append(int(c[1], 16))
+        got.setdefault(c[2], set()).add(int(c[1], 16))
 print('# which font macOS takes a symbol from (PostScript name, code points in hex); tools/mac-cover.py')
 for ps in FILLED:
     ranges = []
-    for code in sorted(got.get(ps, [])):
+    for code in sorted(got.get(ps, ())):
         if ranges and ranges[-1][1] == code - 1:
             ranges[-1][1] = code
         else:
