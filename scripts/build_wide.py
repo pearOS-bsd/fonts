@@ -15,6 +15,7 @@ from fontTools.ttLib.tables.sbixStrike import Strike
 from fontTools import subset
 from fontTools.merge import Merger
 import bucharest as B
+import fill
 
 U = lambda *p: os.path.join(B.UPSTREAM, *p)
 
@@ -23,7 +24,8 @@ PINGFANG = '../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingF
 # the registry asks for the names as the Mac's disk has them, decomposed (NFD), and our file system compares bytes
 CJK_LINKS = [unicodedata.normalize('NFD', 'ヒラギノ角ゴシック W%d.ttc' % i) for i in range(10)] + ['Hiragino Sans GB.ttc', 'CJKSymbolsFallback.ttc', 'AppleSDGothicNeo.ttc']
 EMOJI, SYMBOLS, BRAILLE, MATH = 'Apple Color Emoji.ttc', 'Apple Symbols.ttf', 'Apple Braille.ttf', 'Supplemental/STIXTwoMath.otf'
-FILES = [PINGFANG] + CJK_LINKS + [EMOJI, SYMBOLS, BRAILLE, MATH]          # every file this module answers for
+DINGBATS = 'ZapfDingbats.ttf'
+FILES = [PINGFANG] + CJK_LINKS + [EMOJI, SYMBOLS, BRAILLE, MATH, DINGBATS]          # every file this module answers for
 
 # face numbers of NotoSansCJK-VF.otf.ttc
 JP, KR, SC, TC, HK = range(5)
@@ -147,6 +149,7 @@ def build_symbols(out):
     f.recalcTimestamp = False
     f['head'].created = f['head'].modified = TTFont(a)['head'].modified
     names(f, 'Bucharest Symbols', 'AppleSymbols', NOTE)
+    fill.fill(f, fill.cover().get('AppleSymbols', ()))
     f.save(os.path.join(out, SYMBOLS))
     f = TTFont(b, recalcTimestamp=False)
     opts = subset.Options(notdef_outline=True, recalc_timestamp=False)
@@ -155,6 +158,13 @@ def build_symbols(out):
     s.subset(f)
     names(f, 'Bucharest Braille', 'AppleBraille', NOTE)
     f.save(os.path.join(out, BRAILLE))
+    f = TTFont(b, recalcTimestamp=False)
+    s = subset.Subsetter(subset.Options(notdef_outline=True, recalc_timestamp=False))
+    s.populate(unicodes=range(0x2700, 0x27C0))              # the Dingbats block
+    s.subset(f)
+    names(f, 'Bucharest Dingbats', 'ZapfDingbatsITC', NOTE)
+    fill.fill(f, fill.cover().get('ZapfDingbatsITC', ()))
+    f.save(os.path.join(out, DINGBATS))
 
 
 def links(out):
