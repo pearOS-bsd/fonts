@@ -16,7 +16,8 @@ def load(path):
 
 def main(out):
     want, bad, n = build_compat.faces(), 0, 0
-    covered = list(build_compat.VARIABLE) + list(build_compat.STATIC) + ['LastResort.otf']
+    wide = build_compat.build_wide
+    covered = list(build_compat.VARIABLE) + list(build_compat.STATIC) + ['LastResort.otf'] + wide.FILES
     for name in covered:
         path = os.path.join(out, name)
         if not os.path.exists(path):
@@ -29,10 +30,11 @@ def main(out):
             have.add(nm.getDebugName(6))
             if 'fvar' in f:
                 have.update(nm.getDebugName(i.postscriptNameID) for i in f['fvar'].instances)
+            if 'fvar' in f and name not in wide.FILES:
                 axes = {a.axisTag: a for a in f['fvar'].axes}
                 if 'wght' not in axes or axes['wght'].defaultValue != 400:
                     errs.append('default weight is not 400')
-            if name != 'LastResort.otf':
+            if name not in ('LastResort.otf', wide.MATH):
                 if not (nm.getDebugName(16) or '').startswith('Bucharest'):
                     errs.append('family %r' % nm.getDebugName(16))
                 if not nm.getDebugName(0) or not nm.getDebugName(13):
@@ -40,6 +42,8 @@ def main(out):
         expected = want.get(name, [])
         if name in build_compat.VARIABLE:
             expected = [p for p in expected if p.startswith(build_compat.VARIABLE[name][3])]
+        if name in [wide.PINGFANG] + wide.CJK_LINKS:
+            expected = [p for p in expected if 'Watch' not in p and wide.split(p)[1] in wide.WEIGHTS]
         missing = [p for p in expected if p not in have]
         if missing:
             errs.append('no face for %s' % missing[:5])

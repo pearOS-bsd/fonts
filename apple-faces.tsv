@@ -659,3 +659,399 @@ face	Supplemental/Verdana.ttf	Verdana	Verdana	Regular	-1
 face	Supplemental/Verdana Bold.ttf	Verdana-Bold	Verdana	Bold	-1
 face	Supplemental/Verdana Italic.ttf	Verdana-Italic	Verdana	Italic	-1
 face	Supplemental/Verdana Bold Italic.ttf	Verdana-BoldItalic	Verdana	Bold Italic	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Regular	.PingFang UI SC	RegularText	400
+axis	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	WDTH	1	500	1000
+axis	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	wght	100	501	900
+axis	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	HGHT	1	500	1000
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Ultralight	.PingFang UI SC	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Thin	.PingFang UI SC	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Light	.PingFang UI SC	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Medium	.PingFang UI SC	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Semibold	.PingFang UI SC	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Bold	.PingFang UI SC	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Heavy	.PingFang UI SC	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextSC-Default	.PingFang UI SC	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Regular	.PingFang UI TC	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Ultralight	.PingFang UI TC	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Thin	.PingFang UI TC	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Light	.PingFang UI TC	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Medium	.PingFang UI TC	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Semibold	.PingFang UI TC	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Bold	.PingFang UI TC	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Heavy	.PingFang UI TC	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextTC-Default	.PingFang UI TC	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Regular	.PingFang UI HK	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Ultralight	.PingFang UI HK	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Thin	.PingFang UI HK	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Light	.PingFang UI HK	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Medium	.PingFang UI HK	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Semibold	.PingFang UI HK	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Bold	.PingFang UI HK	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Heavy	.PingFang UI HK	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextHK-Default	.PingFang UI HK	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Regular	.PingFang UI MO	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Ultralight	.PingFang UI MO	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Thin	.PingFang UI MO	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Light	.PingFang UI MO	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Medium	.PingFang UI MO	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Semibold	.PingFang UI MO	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Bold	.PingFang UI MO	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Heavy	.PingFang UI MO	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextMO-Default	.PingFang UI MO	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Regular	.PingFang UI JA	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Ultralight	.PingFang UI JA	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Thin	.PingFang UI JA	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Light	.PingFang UI JA	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Medium	.PingFang UI JA	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Semibold	.PingFang UI JA	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Bold	.PingFang UI JA	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Heavy	.PingFang UI JA	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUITextJA-Default	.PingFang UI JA	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Regular	.PingFang UI SC	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Ultralight	.PingFang UI SC	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Thin	.PingFang UI SC	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Light	.PingFang UI SC	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Medium	.PingFang UI SC	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Semibold	.PingFang UI SC	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Bold	.PingFang UI SC	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Heavy	.PingFang UI SC	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplaySC-Default	.PingFang UI SC	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Regular	.PingFang UI TC	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Ultralight	.PingFang UI TC	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Thin	.PingFang UI TC	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Light	.PingFang UI TC	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Medium	.PingFang UI TC	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Semibold	.PingFang UI TC	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Bold	.PingFang UI TC	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Heavy	.PingFang UI TC	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayTC-Default	.PingFang UI TC	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Regular	.PingFang UI HK	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Ultralight	.PingFang UI HK	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Thin	.PingFang UI HK	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Light	.PingFang UI HK	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Medium	.PingFang UI HK	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Semibold	.PingFang UI HK	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Bold	.PingFang UI HK	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Heavy	.PingFang UI HK	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayHK-Default	.PingFang UI HK	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Regular	.PingFang UI MO	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Ultralight	.PingFang UI MO	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Thin	.PingFang UI MO	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Light	.PingFang UI MO	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Medium	.PingFang UI MO	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Semibold	.PingFang UI MO	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Bold	.PingFang UI MO	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Heavy	.PingFang UI MO	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayMO-Default	.PingFang UI MO	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Regular	.PingFang UI JA	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Ultralight	.PingFang UI JA	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Thin	.PingFang UI JA	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Light	.PingFang UI JA	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Medium	.PingFang UI JA	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Semibold	.PingFang UI JA	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Bold	.PingFang UI JA	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Heavy	.PingFang UI JA	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIDisplayJA-Default	.PingFang UI JA	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Regular	.PingFang UI Watch SC	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Ultralight	.PingFang UI Watch SC	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Thin	.PingFang UI Watch SC	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Light	.PingFang UI Watch SC	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Medium	.PingFang UI Watch SC	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Semibold	.PingFang UI Watch SC	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Bold	.PingFang UI Watch SC	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Heavy	.PingFang UI Watch SC	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextSC-Default	.PingFang UI Watch SC	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Regular	.PingFang UI Watch TC	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Ultralight	.PingFang UI Watch TC	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Thin	.PingFang UI Watch TC	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Light	.PingFang UI Watch TC	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Medium	.PingFang UI Watch TC	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Semibold	.PingFang UI Watch TC	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Bold	.PingFang UI Watch TC	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Heavy	.PingFang UI Watch TC	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextTC-Default	.PingFang UI Watch TC	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Regular	.PingFang UI Watch HK	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Ultralight	.PingFang UI Watch HK	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Thin	.PingFang UI Watch HK	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Light	.PingFang UI Watch HK	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Medium	.PingFang UI Watch HK	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Semibold	.PingFang UI Watch HK	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Bold	.PingFang UI Watch HK	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Heavy	.PingFang UI Watch HK	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextHK-Default	.PingFang UI Watch HK	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Regular	.PingFang UI Watch MO	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Ultralight	.PingFang UI Watch MO	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Thin	.PingFang UI Watch MO	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Light	.PingFang UI Watch MO	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Medium	.PingFang UI Watch MO	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Semibold	.PingFang UI Watch MO	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Bold	.PingFang UI Watch MO	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Heavy	.PingFang UI Watch MO	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextMO-Default	.PingFang UI Watch MO	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Regular	.PingFang UI Watch JA	RegularText	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Ultralight	.PingFang UI Watch JA	UltralightText	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Thin	.PingFang UI Watch JA	ThinText	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Light	.PingFang UI Watch JA	LightText	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Medium	.PingFang UI Watch JA	MediumText	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Semibold	.PingFang UI Watch JA	SemiboldText	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Bold	.PingFang UI Watch JA	BoldText	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Heavy	.PingFang UI Watch JA	HeavyText	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchTextJA-Default	.PingFang UI Watch JA	DefaultText	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Regular	.PingFang UI Watch SC	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Ultralight	.PingFang UI Watch SC	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Thin	.PingFang UI Watch SC	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Light	.PingFang UI Watch SC	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Medium	.PingFang UI Watch SC	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Semibold	.PingFang UI Watch SC	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Bold	.PingFang UI Watch SC	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Heavy	.PingFang UI Watch SC	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplaySC-Default	.PingFang UI Watch SC	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Regular	.PingFang UI Watch TC	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Ultralight	.PingFang UI Watch TC	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Thin	.PingFang UI Watch TC	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Light	.PingFang UI Watch TC	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Medium	.PingFang UI Watch TC	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Semibold	.PingFang UI Watch TC	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Bold	.PingFang UI Watch TC	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Heavy	.PingFang UI Watch TC	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayTC-Default	.PingFang UI Watch TC	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Regular	.PingFang UI Watch HK	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Ultralight	.PingFang UI Watch HK	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Thin	.PingFang UI Watch HK	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Light	.PingFang UI Watch HK	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Medium	.PingFang UI Watch HK	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Semibold	.PingFang UI Watch HK	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Bold	.PingFang UI Watch HK	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Heavy	.PingFang UI Watch HK	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayHK-Default	.PingFang UI Watch HK	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Regular	.PingFang UI Watch MO	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Ultralight	.PingFang UI Watch MO	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Thin	.PingFang UI Watch MO	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Light	.PingFang UI Watch MO	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Medium	.PingFang UI Watch MO	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Semibold	.PingFang UI Watch MO	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Bold	.PingFang UI Watch MO	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Heavy	.PingFang UI Watch MO	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayMO-Default	.PingFang UI Watch MO	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Regular	.PingFang UI Watch JA	RegularDisplay	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Ultralight	.PingFang UI Watch JA	UltralightDisplay	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Thin	.PingFang UI Watch JA	ThinDisplay	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Light	.PingFang UI Watch JA	LightDisplay	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Medium	.PingFang UI Watch JA	MediumDisplay	500
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Semibold	.PingFang UI Watch JA	SemiboldDisplay	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Bold	.PingFang UI Watch JA	BoldDisplay	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Heavy	.PingFang UI Watch JA	HeavyDisplay	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangUIWatchDisplayJA-Default	.PingFang UI Watch JA	DefaultDisplay	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangSC-Regular	PingFang SC	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangSC-Ultralight	PingFang SC	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangSC-Thin	PingFang SC	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangSC-Light	PingFang SC	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangSC-Medium	PingFang SC	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangSC-Semibold	PingFang SC	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangTC-Regular	PingFang TC	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangTC-Ultralight	PingFang TC	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangTC-Thin	PingFang TC	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangTC-Light	PingFang TC	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangTC-Medium	PingFang TC	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangTC-Semibold	PingFang TC	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangHK-Regular	PingFang HK	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangHK-Ultralight	PingFang HK	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangHK-Thin	PingFang HK	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangHK-Light	PingFang HK	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangHK-Medium	PingFang HK	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangHK-Semibold	PingFang HK	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangMO-Regular	PingFang MO	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangMO-Ultralight	PingFang MO	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangMO-Thin	PingFang MO	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangMO-Light	PingFang MO	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangMO-Medium	PingFang MO	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	PingFangMO-Semibold	PingFang MO	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Regular	.PingFang SC	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Ultralight	.PingFang SC	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Thin	.PingFang SC	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Light	.PingFang SC	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Medium	.PingFang SC	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Semibold	.PingFang SC	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Bold	.PingFang SC	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangSC-Heavy	.PingFang SC	Heavy	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Regular	.PingFang TC	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Ultralight	.PingFang TC	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Thin	.PingFang TC	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Light	.PingFang TC	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Medium	.PingFang TC	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Semibold	.PingFang TC	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Bold	.PingFang TC	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangTC-Heavy	.PingFang TC	Heavy	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Regular	.PingFang HK	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Ultralight	.PingFang HK	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Thin	.PingFang HK	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Light	.PingFang HK	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Medium	.PingFang HK	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Semibold	.PingFang HK	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Bold	.PingFang HK	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangHK-Heavy	.PingFang HK	Heavy	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Regular	.PingFang MO	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Ultralight	.PingFang MO	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Thin	.PingFang MO	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Light	.PingFang MO	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Medium	.PingFang MO	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Semibold	.PingFang MO	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Bold	.PingFang MO	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangMO-Heavy	.PingFang MO	Heavy	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Regular	.PingFang Watch SC	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Ultralight	.PingFang Watch SC	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Thin	.PingFang Watch SC	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Light	.PingFang Watch SC	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Medium	.PingFang Watch SC	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Semibold	.PingFang Watch SC	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Bold	.PingFang Watch SC	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchSC-Heavy	.PingFang Watch SC	Heavy	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Regular	.PingFang Watch TC	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Ultralight	.PingFang Watch TC	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Thin	.PingFang Watch TC	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Light	.PingFang Watch TC	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Medium	.PingFang Watch TC	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Semibold	.PingFang Watch TC	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Bold	.PingFang Watch TC	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchTC-Heavy	.PingFang Watch TC	Heavy	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Regular	.PingFang Watch HK	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Ultralight	.PingFang Watch HK	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Thin	.PingFang Watch HK	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Light	.PingFang Watch HK	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Medium	.PingFang Watch HK	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Semibold	.PingFang Watch HK	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Bold	.PingFang Watch HK	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchHK-Heavy	.PingFang Watch HK	Heavy	800
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Regular	.PingFang Watch MO	Regular	400
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Ultralight	.PingFang Watch MO	Ultralight	100
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Thin	.PingFang Watch MO	Thin	200
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Light	.PingFang Watch MO	Light	300
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Medium	.PingFang Watch MO	Medium	-1
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Semibold	.PingFang Watch MO	Semibold	600
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Bold	.PingFang Watch MO	Bold	700
+face	../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc	.PingFangWatchMO-Heavy	.PingFang Watch MO	Heavy	800
+face	ヒラギノ角ゴシック W0.ttc	HiraginoSans-W0	Hiragino Sans	W0	-1
+face	ヒラギノ角ゴシック W0.ttc	.HiraKakuInterface-W0	.Hiragino Kaku Gothic Interface	W0	-1
+face	ヒラギノ角ゴシック W1.ttc	HiraginoSans-W1	Hiragino Sans	W1	-1
+face	ヒラギノ角ゴシック W1.ttc	.HiraKakuInterface-W1	.Hiragino Kaku Gothic Interface	W1	-1
+face	ヒラギノ角ゴシック W2.ttc	HiraginoSans-W2	Hiragino Sans	W2	-1
+face	ヒラギノ角ゴシック W2.ttc	.HiraKakuInterface-W2	.Hiragino Kaku Gothic Interface	W2	-1
+face	ヒラギノ角ゴシック W3.ttc	HiraginoSans-W3	Hiragino Sans	W3	-1
+face	ヒラギノ角ゴシック W3.ttc	.HiraKakuInterface-W3	.Hiragino Kaku Gothic Interface	W3	-1
+face	ヒラギノ角ゴシック W3.ttc	HiraKakuProN-W3	Hiragino Kaku Gothic ProN	W3	-1
+face	ヒラギノ角ゴシック W3.ttc	HiraKakuPro-W3	Hiragino Kaku Gothic Pro	W3	-1
+face	ヒラギノ角ゴシック W4.ttc	HiraginoSans-W4	Hiragino Sans	W4	-1
+face	ヒラギノ角ゴシック W4.ttc	.HiraKakuInterface-W4	.Hiragino Kaku Gothic Interface	W4	-1
+face	ヒラギノ角ゴシック W5.ttc	HiraginoSans-W5	Hiragino Sans	W5	-1
+face	ヒラギノ角ゴシック W5.ttc	.HiraKakuInterface-W5	.Hiragino Kaku Gothic Interface	W5	-1
+face	ヒラギノ角ゴシック W6.ttc	HiraginoSans-W6	Hiragino Sans	W6	-1
+face	ヒラギノ角ゴシック W6.ttc	.HiraKakuInterface-W6	.Hiragino Kaku Gothic Interface	W6	-1
+face	ヒラギノ角ゴシック W6.ttc	HiraKakuProN-W6	Hiragino Kaku Gothic ProN	W6	-1
+face	ヒラギノ角ゴシック W6.ttc	HiraKakuPro-W6	Hiragino Kaku Gothic Pro	W6	-1
+face	ヒラギノ角ゴシック W7.ttc	HiraginoSans-W7	Hiragino Sans	W7	-1
+face	ヒラギノ角ゴシック W7.ttc	.HiraKakuInterface-W7	.Hiragino Kaku Gothic Interface	W7	-1
+face	ヒラギノ角ゴシック W8.ttc	HiraginoSans-W8	Hiragino Sans	W8	-1
+face	ヒラギノ角ゴシック W8.ttc	.HiraKakuInterface-W8	.Hiragino Kaku Gothic Interface	W8	-1
+face	ヒラギノ角ゴシック W8.ttc	HiraKakuStd-W8	Hiragino Kaku Gothic Std	W8	-1
+face	ヒラギノ角ゴシック W8.ttc	HiraKakuStdN-W8	Hiragino Kaku Gothic StdN	W8	-1
+face	ヒラギノ角ゴシック W9.ttc	HiraginoSans-W9	Hiragino Sans	W9	-1
+face	ヒラギノ角ゴシック W9.ttc	.HiraKakuInterface-W9	.Hiragino Kaku Gothic Interface	W9	-1
+face	Hiragino Sans GB.ttc	HiraginoSansGB-W3	Hiragino Sans GB	W3	-1
+face	Hiragino Sans GB.ttc	.HiraginoSansGBInterface-W3	.Hiragino Sans GB Interface	W3	-1
+face	Hiragino Sans GB.ttc	HiraginoSansGB-W6	Hiragino Sans GB	W6	-1
+face	Hiragino Sans GB.ttc	.HiraginoSansGBInterface-W6	.Hiragino Sans GB Interface	W6	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackHK-Thin	.CJK Symbols Fallback HK	Thin	250
+axis	CJKSymbolsFallback.ttc	wght	250	542	900
+axis	CJKSymbolsFallback.ttc	opsz	19	20	20
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackHK-Light	.CJK Symbols Fallback HK	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackHK-Regular	.CJK Symbols Fallback HK	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackHK-Medium	.CJK Symbols Fallback HK	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackHK-Semibold	.CJK Symbols Fallback HK	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackHK-Bold	.CJK Symbols Fallback HK	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackHK-Heavy	.CJK Symbols Fallback HK	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackJA-Thin	.CJK Symbols Fallback JA	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackJA-Light	.CJK Symbols Fallback JA	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackJA-Regular	.CJK Symbols Fallback JA	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackJA-Medium	.CJK Symbols Fallback JA	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackJA-Semibold	.CJK Symbols Fallback JA	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackJA-Bold	.CJK Symbols Fallback JA	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackJA-Heavy	.CJK Symbols Fallback JA	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackMO-Thin	.CJK Symbols Fallback MO	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackMO-Light	.CJK Symbols Fallback MO	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackMO-Regular	.CJK Symbols Fallback MO	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackMO-Medium	.CJK Symbols Fallback MO	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackMO-Semibold	.CJK Symbols Fallback MO	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackMO-Bold	.CJK Symbols Fallback MO	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackMO-Heavy	.CJK Symbols Fallback MO	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackSC-Thin	.CJK Symbols Fallback SC	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackSC-Light	.CJK Symbols Fallback SC	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackSC-Regular	.CJK Symbols Fallback SC	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackSC-Medium	.CJK Symbols Fallback SC	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackSC-Semibold	.CJK Symbols Fallback SC	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackSC-Bold	.CJK Symbols Fallback SC	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackSC-Heavy	.CJK Symbols Fallback SC	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackTC-Thin	.CJK Symbols Fallback TC	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackTC-Light	.CJK Symbols Fallback TC	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackTC-Regular	.CJK Symbols Fallback TC	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackTC-Medium	.CJK Symbols Fallback TC	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackTC-Semibold	.CJK Symbols Fallback TC	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackTC-Bold	.CJK Symbols Fallback TC	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackTC-Heavy	.CJK Symbols Fallback TC	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchHK-Thin	.CJK Symbols Fallback Watch HK	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchHK-Light	.CJK Symbols Fallback Watch HK	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchHK-Regular	.CJK Symbols Fallback Watch HK	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchHK-Medium	.CJK Symbols Fallback Watch HK	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchHK-Semibold	.CJK Symbols Fallback Watch HK	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchHK-Bold	.CJK Symbols Fallback Watch HK	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchHK-Heavy	.CJK Symbols Fallback Watch HK	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchJA-Thin	.CJK Symbols Fallback Watch JA	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchJA-Light	.CJK Symbols Fallback Watch JA	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchJA-Regular	.CJK Symbols Fallback Watch JA	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchJA-Medium	.CJK Symbols Fallback Watch JA	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchJA-Semibold	.CJK Symbols Fallback Watch JA	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchJA-Bold	.CJK Symbols Fallback Watch JA	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchJA-Heavy	.CJK Symbols Fallback Watch JA	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchMO-Thin	.CJK Symbols Fallback Watch MO	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchMO-Light	.CJK Symbols Fallback Watch MO	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchMO-Regular	.CJK Symbols Fallback Watch MO	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchMO-Medium	.CJK Symbols Fallback Watch MO	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchMO-Semibold	.CJK Symbols Fallback Watch MO	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchMO-Bold	.CJK Symbols Fallback Watch MO	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchMO-Heavy	.CJK Symbols Fallback Watch MO	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchSC-Thin	.CJK Symbols Fallback Watch SC	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchSC-Light	.CJK Symbols Fallback Watch SC	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchSC-Regular	.CJK Symbols Fallback Watch SC	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchSC-Medium	.CJK Symbols Fallback Watch SC	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchSC-Semibold	.CJK Symbols Fallback Watch SC	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchSC-Bold	.CJK Symbols Fallback Watch SC	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchSC-Heavy	.CJK Symbols Fallback Watch SC	Heavy	865
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchTC-Thin	.CJK Symbols Fallback Watch TC	Thin	250
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchTC-Light	.CJK Symbols Fallback Watch TC	Light	415
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchTC-Regular	.CJK Symbols Fallback Watch TC	Regular	-1
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchTC-Medium	.CJK Symbols Fallback Watch TC	Medium	596
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchTC-Semibold	.CJK Symbols Fallback Watch TC	Semibold	652
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchTC-Bold	.CJK Symbols Fallback Watch TC	Bold	725
+face	CJKSymbolsFallback.ttc	.CJKSymbolsFallbackWatchTC-Heavy	.CJK Symbols Fallback Watch TC	Heavy	865
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-Regular	Apple SD Gothic Neo	Regular	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-Regular	.Apple SD Gothic NeoI	Regular	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-Medium	Apple SD Gothic Neo	Medium	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-Medium	.Apple SD Gothic NeoI	Medium	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-SemiBold	Apple SD Gothic Neo	SemiBold	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-SemiBold	.Apple SD Gothic NeoI	SemiBold	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-Bold	Apple SD Gothic Neo	Bold	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-Bold	.Apple SD Gothic NeoI	Bold	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-Light	Apple SD Gothic Neo	Light	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-Light	.Apple SD Gothic NeoI	Light	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-Thin	Apple SD Gothic Neo	Thin	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-Thin	.Apple SD Gothic NeoI	Thin	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-UltraLight	Apple SD Gothic Neo	UltraLight	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-UltraLight	.Apple SD Gothic NeoI	UltraLight	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-ExtraBold	Apple SD Gothic Neo	ExtraBold	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-ExtraBold	.Apple SD Gothic NeoI	ExtraBold	-1
+face	AppleSDGothicNeo.ttc	AppleSDGothicNeo-Heavy	Apple SD Gothic Neo	Heavy	-1
+face	AppleSDGothicNeo.ttc	.AppleSDGothicNeoI-Heavy	.Apple SD Gothic NeoI	Heavy	-1
+face	Apple Color Emoji.ttc	AppleColorEmoji	Apple Color Emoji	Regular	-1
+face	Apple Color Emoji.ttc	.AppleColorEmojiUI	.Apple Color Emoji UI	Regular	-1
+face	Apple Symbols.ttf	AppleSymbols	Apple Symbols	Regular	-1
+face	Apple Braille.ttf	AppleBraille	Apple Braille	Regular	-1
+face	Supplemental/STIXTwoMath.otf	STIXTwoMath-Regular	STIX Two Math	Regular	-1

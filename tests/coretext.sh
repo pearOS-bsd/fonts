@@ -5,14 +5,16 @@ D=$(cd "$(dirname "$0")/.." && pwd); T=$(mktemp -d); COMPAT=$(cd "$1" && pwd); F
 cc -O2 -o "$T/ctfaces" "$D/tests/ctfaces.c" -framework CoreText -framework CoreFoundation
 (cd "$FAMILY" && "$T/ctfaces" *.ttf) | awk -F'\t' '$1=="face"' > "$T/family.tsv"
 test "$(cut -f2 "$T/family.tsv" | sort -u | wc -l)" -eq "$(ls "$FAMILY"/*.ttf | wc -l)"
-(cd "$COMPAT" && find . -type f \( -name '*.ttf' -o -name '*.ttc' -o -name '*.otf' \) | sed 's,^\./,,' | while read -r f; do "$T/ctfaces" "$f"; done) | awk -F'\t' '$1=="face"{print $2"\t"$3}' | sort -u > "$T/have"
+PF=../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc
+(cd "$COMPAT" && { echo "$PF"; find . \( -type f -o -type l \) \( -name '*.ttf' -o -name '*.ttc' -o -name '*.otf' \) | sed 's,^\./,,'; } | while read -r f; do "$T/ctfaces" "$f"; done) | awk -F'\t' '$1=="face"{print $2"\t"$3}' | sort -u > "$T/have"
 # the files the set covers, without the faces the set does not provide on purpose (other scripts of SFIndia, the Watch faces of ThonburiUI)
-awk -F'\t' '$1=="face"{print $2"\t"$3}' "$D/apple-faces.tsv" | grep -v -E '^SFIndia\.ttc	\.SF(Bangla|Gujarati|Gurmukhi|Kannada|Malayalam|Odia|Oriya|Tamil|Telugu|Sinhala)|^ThonburiUI\.ttc	\.ThonburiUIWatch' | sort -u > "$T/want"
+awk -F'\t' '$1=="face"{print $2"\t"$3}' "$D/apple-faces.tsv" | grep -v -E '^SFIndia\.ttc	\.SF(Bangla|Gujarati|Gurmukhi|Kannada|Malayalam|Odia|Oriya|Tamil|Telugu|Sinhala)|^ThonburiUI\.ttc	\.ThonburiUIWatch|PingFangWatch|PingFangUIWatch|CJKSymbolsFallbackWatch' | sort -u > "$T/want"
 missing=$(comm -23 "$T/want" "$T/have")
 cc -O2 -o "$T/ctpear" "$D/tests/ctpear.c" -framework CoreText -framework CoreGraphics -framework CoreFoundation
 "$T/ctpear" scan                                            # the code point of the pear is free in every font of this Mac
 "$T/ctpear" check "$FAMILY"/*.ttf
-(cd "$COMPAT" && find . -type f \( -name '*.ttf' -o -name '*.ttc' \) -print0 | xargs -0 "$T/ctpear" check)
+# the pear and the apple are in the Latin fonts, not in the CJK, emoji, symbol and math fonts (build_wide.py)
+(cd "$COMPAT" && find . -type f \( -name '*.ttf' -o -name '*.ttc' \) ! -name 'Apple *' -print0 | xargs -0 "$T/ctpear" check)
 if [ -n "${RENDER:-}" ]; then "$T/ctpear" render "$RENDER" "$FAMILY"; fi
 rm -rf "$T"
 if [ -n "$missing" ]; then echo "faces CoreText does not find:"; echo "$missing"; exit 1; fi

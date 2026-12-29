@@ -12,6 +12,7 @@ from fontTools.ttLib.tables._f_v_a_r import NamedInstance
 from fontTools.varLib import instancer
 import bucharest as B
 import build_bucharest
+import build_wide
 import fruit
 
 # weight word of a PostScript name -> wght value (the CSS / OpenType scale, which SF, New York and our upstreams all use)
@@ -132,7 +133,7 @@ def variable(path, family, metrics, prefix, wanted):
     return f
 
 
-def main(out):
+def main(out, links=True):
     want = faces()
     built = os.path.join(out, '.built')
     build_bucharest.build(built, {'ui', 'mono', 'serif'})
@@ -170,7 +171,10 @@ def main(out):
     f.save(os.path.join(out, 'LastResort.otf'))
     import shutil
     shutil.rmtree(built)
-    print('compatibility set: %d files in %s' % (len(VARIABLE) + len(STATIC) + 1, out))
+    build_wide.build(want, out)
+    if links:
+        build_wide.links(out)
+    print('compatibility set: %d files in %s' % (len(VARIABLE) + len(STATIC) + 1 + len(build_wide.FILES), out))
 
 
 if __name__ == '__main__':
