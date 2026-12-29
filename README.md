@@ -10,7 +10,10 @@ This repository holds the fonts that replace them: open fonts under the SIL Open
 | monospace (SF Mono, Menlo, Monaco) | SF Mono | **Bucharest Mono** | JetBrains Mono | BM |
 | serif (New York) | New York | **Bucharest Serif** | Source Serif 4 | BS |
 | rounded (SF Pro Rounded) | SF Pro Rounded | **Bucharest Rounded** | Nunito | BR |
-| other scripts (Arabic, Hebrew, Thai, Devanagari; no CJK yet) | SF Arabic, PingFang, Hiragino... | **Bucharest Universal** | Noto family | BU |
+| other scripts (Arabic, Hebrew, Thai, Devanagari) | SF Arabic, PingFang, Hiragino... | **Bucharest Universal** | Noto family | BU |
+
+CJK, emoji, symbols and mathematics come from Noto Sans CJK, Noto Color Emoji, Noto Sans Symbols and STIX Two Math, only under Apple's file and PostScript names (`scripts/build_wide.py`).
+They add about 45 MB to an image (CJK 33 MB, stored once; emoji 11 MB).
 
 ## Use
 ```sh

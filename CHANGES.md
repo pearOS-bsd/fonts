@@ -24,6 +24,13 @@ The apple's stem, leaf and body get heavier with the weight (`gvar` deltas in th
 U+E9EA was chosen because nothing we know of uses it: it is outside Apple's corporate private range (U+F860-U+F8FF, Unicode's `CORPCHAR.TXT`), outside plane 16 (SF Symbols), mapped by
 none of the upstream fonts, by no font of macOS (checked on every CI run, `tests/ctpear.c scan`) and by none of Apple's keyboard layouts.
 
+## CJK, emoji and symbol fonts (`scripts/build_wide.py`)
+* CJK: the five faces of Noto Sans CJK are used as they are (same CFF2 glyph table); `DSIG` and `STAT` removed, `name` and `fvar` named instances rewritten.  The default instance stays
+  the upstream's (Thin, under a name of ours); every Apple name is a named instance at its weight (W0...W9 and Ultralight...Heavy mapped to 100...900).  Line metrics are upstream's.
+* Emoji: the PNG images of the `CBDT` table moved unchanged into an `sbix` table (what CoreText draws), empty `glyf` outlines added.
+* Symbols: Noto Sans Symbols and Symbols 2 merged (fontTools merger); Braille is the subset U+2800-U+28FF of Symbols 2.
+* No pear and apple glyphs in these fonts (the CJK fonts already have 65535 glyphs).
+
 ## Compatibility set (`scripts/build-compat.py`)
 The same fonts again, at the file names and under the PostScript names of Apple's system fonts, because Apple's font registry asks for exactly those.
 * PostScript name (id 6) is Apple's identifier; family, full name, copyright and licence stay ours and the upstream's.
