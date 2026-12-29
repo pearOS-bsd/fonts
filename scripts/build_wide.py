@@ -83,12 +83,12 @@ def build_cjk(want, dst):
             if t in f:
                 del f[t]
         # name id 6 is ours: it stands for the default coordinates (Thin); Apple's names are all named instances, each at its own weight
-        ps = 'BucharestCJK%s-%s' % (REGION[r], re.sub(r'[^A-Za-z0-9]', '', prefix))
+        ps = 'BucharestCJK%s-%s' % (REGION[r], re.sub(r'[^A-Za-z0-9]', '', prefix.replace('.', 'Dot')))
         family = 'Bucharest CJK ' + REGION[r]
         names(f, family, ps, 'Noto Sans CJK under PostScript names that the font registry of macOS asks for; see pearOS-bsd/fonts.')
         fvar, nm = f['fvar'], f['name']
         fvar.instances = []
-        seen = {}
+        seen = {100: 0}                                    # 100 is the default instance (name id 6): CoreText would not list another name there
         for name, w in members:
             k = seen[w] = seen.get(w, -1) + 1             # CoreText lists one face per distinct coordinate
             inst = NamedInstance()
