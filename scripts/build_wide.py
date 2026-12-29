@@ -157,7 +157,7 @@ def build_symbols(out):
 
 
 def links(out):
-    """Apple's other CJK file names -> the one collection.  A separate step: iso/build.sh turns every link of the image into a copy at one point, so it calls this after it."""
+    """Apple's other CJK file names -> the one collection"""
     for name in CJK_LINKS:
         p = os.path.join(out, name)
         if os.path.lexists(p):

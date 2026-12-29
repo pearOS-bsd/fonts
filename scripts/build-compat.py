@@ -133,7 +133,7 @@ def variable(path, family, metrics, prefix, wanted):
     return f
 
 
-def main(out, links=True):
+def main(out):
     want = faces()
     built = os.path.join(out, '.built')
     build_bucharest.build(built, {'ui', 'mono', 'serif'})
@@ -172,8 +172,7 @@ def main(out, links=True):
     import shutil
     shutil.rmtree(built)
     build_wide.build(want, out)
-    if links:
-        build_wide.links(out)
+    build_wide.links(out)
     print('compatibility set: %d files in %s' % (len(VARIABLE) + len(STATIC) + 1 + len(build_wide.FILES), out))
 
 
