@@ -16,6 +16,9 @@ jobs:
           while read -r f; do ./ctfaces "$f"; done < files.txt > faces.tsv
           for f in /System/Library/Fonts/*W[0-9].ttc "/System/Library/Fonts/Hiragino Sans GB.ttc" /System/Library/Fonts/CJKSymbolsFallback.ttc /System/Library/Fonts/AppleSDGothicNeo.ttc; do ./ctfaces "$f"; done > cjk-faces.tsv
           sh tools/mac-faces.sh "$PWD/full-faces.tsv"
+          for t in ctfallback ctwide; do cc -arch x86_64 -mmacosx-version-min=14.0 -O2 -o "$t-x86_64" "tests/$t.c" -framework CoreText -framework CoreGraphics -framework CoreFoundation; done
+          ./ctwide-x86_64 wide.ppm > wide-mac.txt
+          sips -s format png wide.ppm --out wide-mac.png
           ls -l /System/Library/Fonts /System/Library/Fonts/Supplemental > ls.txt
       - uses: actions/upload-artifact@v4
-        with: { name: mac-probe, path: "fallback.tsv\nfaces.tsv\ncjk-faces.tsv\nls.txt\nfull-faces.tsv" }
+        with: { name: mac-probe, path: "fallback.tsv\nfaces.tsv\ncjk-faces.tsv\nls.txt\nfull-faces.tsv\nctfallback-x86_64\nctwide-x86_64\nwide-mac.txt\nwide-mac.png" }
