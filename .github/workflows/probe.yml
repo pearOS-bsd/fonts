@@ -1,7 +1,7 @@
 name: probe
+# what a Mac answers: fallback names, face names, symbol scan (input of apple-faces.tsv and apple-cover.tsv)
 on:
-  push:
-    branches: [feat/cjk-emoji-symbols]
+  workflow_dispatch:
 jobs:
   probe:
     runs-on: macos-26
