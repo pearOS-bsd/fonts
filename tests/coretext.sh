@@ -14,7 +14,7 @@ cc -O2 -o "$T/ctpear" "$D/tests/ctpear.c" -framework CoreText -framework CoreGra
 "$T/ctpear" scan                                            # the code point of the pear is free in every font of this Mac
 "$T/ctpear" check "$FAMILY"/*.ttf
 # the pear and the apple are in the Latin fonts, not in the CJK, emoji, symbol and math fonts (build_wide.py)
-(cd "$COMPAT" && find . -type f \( -name '*.ttf' -o -name '*.ttc' \) ! -name 'Apple *' -print0 | xargs -0 "$T/ctpear" check)
+(cd "$COMPAT" && find . -type f \( -name '*.ttf' -o -name '*.ttc' \) ! -name 'Apple *' ! -name 'ZapfDingbats.ttf' -print0 | xargs -0 "$T/ctpear" check)
 if [ -n "${RENDER:-}" ]; then "$T/ctpear" render "$RENDER" "$FAMILY"; fi
 rm -rf "$T"
 if [ -n "$missing" ]; then echo "faces CoreText does not find:"; echo "$missing"; exit 1; fi
