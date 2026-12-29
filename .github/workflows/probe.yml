@@ -1,0 +1,19 @@
+name: probe
+on:
+  push:
+    branches: [feat/cjk-emoji-symbols]
+jobs:
+  probe:
+    runs-on: macos-26-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: fallback names on a Mac
+        run: |
+          cc -O2 -o ctfallback tests/ctfallback.c -framework CoreText -framework CoreFoundation
+          cc -O2 -o ctfaces tests/ctfaces.c -framework CoreText -framework CoreFoundation
+          ./ctfallback -l > fallback.tsv
+          cut -f5 fallback.tsv | grep '^/' | sort -u > files.txt
+          while read -r f; do ./ctfaces "$f"; done < files.txt > faces.tsv
+          ls -l /System/Library/Fonts /System/Library/Fonts/Supplemental > ls.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: mac-probe, path: "fallback.tsv\nfaces.tsv\nls.txt" }
