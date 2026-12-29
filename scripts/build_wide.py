@@ -6,7 +6,7 @@ AppleSymbols, AppleBraille, STIXTwoMath-Regular.  Glyph outlines are the upstrea
 CJK: one variable TrueType collection made from Noto Sans CJK (all five regional glyph sets share one glyph table).  It is stored once, at PingFang's path, and Apple's other CJK
 file names are symbolic links to it (links()).  Each face carries the Apple names as named instances on the wght axis.
 Emoji: Noto Color Emoji with its bitmaps moved from CBDT to sbix, the table CoreText draws (the PNG data is byte for byte the same)."""
-import os, re, shutil
+import os, re, shutil, unicodedata
 from fontTools.ttLib import TTFont, TTCollection, newTable
 from fontTools.ttLib.tables._f_v_a_r import NamedInstance
 from fontTools.ttLib.tables._g_l_y_f import Glyph
@@ -20,7 +20,8 @@ U = lambda *p: os.path.join(B.UPSTREAM, *p)
 
 # relative to System/Library/Fonts
 PINGFANG = '../PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc'
-CJK_LINKS = ['ヒラギノ角ゴシック W%d.ttc' % i for i in range(10)] + ['Hiragino Sans GB.ttc', 'CJKSymbolsFallback.ttc', 'AppleSDGothicNeo.ttc']
+# the registry asks for the names as the Mac's disk has them, decomposed (NFD), and our file system compares bytes
+CJK_LINKS = [unicodedata.normalize('NFD', 'ヒラギノ角ゴシック W%d.ttc' % i) for i in range(10)] + ['Hiragino Sans GB.ttc', 'CJKSymbolsFallback.ttc', 'AppleSDGothicNeo.ttc']
 EMOJI, SYMBOLS, BRAILLE, MATH = 'Apple Color Emoji.ttc', 'Apple Symbols.ttf', 'Apple Braille.ttf', 'Supplemental/STIXTwoMath.otf'
 FILES = [PINGFANG] + CJK_LINKS + [EMOJI, SYMBOLS, BRAILLE, MATH]          # every file this module answers for
 

@@ -19,6 +19,7 @@ jobs:
           for t in ctfallback ctwide; do cc -arch x86_64 -mmacosx-version-min=14.0 -O2 -o "$t-x86_64" "tests/$t.c" -framework CoreText -framework CoreGraphics -framework CoreFoundation; done
           ./ctwide-x86_64 wide.ppm > wide-mac.txt
           sips -s format png wide.ppm --out wide-mac.png
+          ./ctfallback -s > scan.tsv
           ls -l /System/Library/Fonts /System/Library/Fonts/Supplemental > ls.txt
       - uses: actions/upload-artifact@v4
-        with: { name: mac-probe, path: "fallback.tsv\nfaces.tsv\ncjk-faces.tsv\nls.txt\nfull-faces.tsv\nctfallback-x86_64\nctwide-x86_64\nwide-mac.txt\nwide-mac.png" }
+        with: { name: mac-probe, path: "fallback.tsv\nfaces.tsv\ncjk-faces.tsv\nls.txt\nfull-faces.tsv\nctfallback-x86_64\nctwide-x86_64\nwide-mac.txt\nwide-mac.png\nscan.tsv" }

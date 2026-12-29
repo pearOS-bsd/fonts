@@ -68,10 +68,25 @@ int main(int argc, char **argv)
     static const char *LANG[] = { NULL, "ja", "zh-Hans", "zh-Hant", "zh-HK", "ko" };
     CTFontRef base = CTFontCreateUIFontForLanguage(kCTFontUIFontSystem, 13, NULL);
     setvbuf(stdout, NULL, _IOLBF, 0);
-    for (size_t j = 0; j < sizeof LANG / sizeof *LANG; j++)
+    for (size_t j = 0; (argc < 2 || strcmp(argv[1], "-s")) && j < sizeof LANG / sizeof *LANG; j++)
         for (size_t i = 0; i < sizeof TEXT / sizeof *TEXT; i++)
             if (j == 0 || i < 11)                                        /* the language only matters for the CJK rows */
                 one(base, LANG[j], TEXT[i][0], TEXT[i][1]);
+    if (argc > 1 && !strcmp(argv[1], "-s")) {                          /* scan: which font each symbol code point falls back to */
+        static const UInt32 R[][2] = { { 0x2000, 0x2BFF }, { 0x1D100, 0x1D1FF }, { 0x1F000, 0x1F2FF } };
+        for (size_t i = 0; i < sizeof R / sizeof *R; i++)
+            for (UInt32 c = R[i][0]; c <= R[i][1]; c++) {
+                UniChar u[2] = { (UniChar)c };
+                CFIndex n = 1;
+                if (c > 0xFFFF) { u[0] = (UniChar)(0xD800 + ((c - 0x10000) >> 10)); u[1] = (UniChar)(0xDC00 + ((c - 0x10000) & 0x3FF)); n = 2; }
+                CFStringRef s = CFStringCreateWithCharacters(NULL, u, n);
+                CTFontRef f = CTFontCreateForString(base, s, CFRangeMake(0, n));
+                CFStringRef ps = CTFontCopyPostScriptName(f);
+                printf("scan\t%04X\t%s\n", (unsigned)c, S(ps));
+                CFRelease(ps); CFRelease(f); CFRelease(s);
+            }
+        return 0;
+    }
     if (argc > 1 && !strcmp(argv[1], "-l"))
         for (size_t j = 1; j < sizeof LANG / sizeof *LANG; j++) {
             CFStringRef l = C(LANG[j]);
