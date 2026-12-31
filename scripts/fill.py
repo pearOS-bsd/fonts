@@ -20,8 +20,13 @@ DONORS = {'symbols2': ('noto-sans-symbols2', 'NotoSansSymbols2-Regular.ttf'), 's
           'serif': ('source-serif-4', 'SourceSerif4-Regular.ttf'), 'math': ('stix-two-math', 'STIXTwoMath-Regular.otf'),
           'arabic': ('noto-sans-arabic', 'NotoSansArabic-Regular.ttf'), 'hebrew': ('noto-sans-hebrew', 'NotoSansHebrew-Regular.ttf'),
           'thai': ('noto-sans-thai', 'NotoSansThai-Regular.ttf'), 'devanagari': ('noto-sans-devanagari', 'NotoSansDevanagari-Regular.ttf'),
+          'music': ('noto-music', 'NotoMusic-Regular.ttf'), 'armenian': ('noto-sans-armenian', 'NotoSansArmenian-Regular.ttf'),
+          'coptic': ('noto-sans-coptic', 'NotoSansCoptic-Regular.ttf'), 'glagolitic': ('noto-sans-glagolitic', 'NotoSansGlagolitic-Regular.ttf'),
+          'tifinagh': ('noto-sans-tifinagh', 'NotoSansTifinagh-Regular.ttf'), 'ethiopic': ('noto-sans-ethiopic', 'NotoSansEthiopic-Regular.ttf'),
+          'linearb': ('noto-sans-linear-b', 'NotoSansLinearB-Regular.ttf'),
           'cjk': ('noto-sans-cjk', 'NotoSansCJK-VF.otf.ttc')}
-ORDER = ['symbols2', 'symbols', 'ui', 'sans', 'mono', 'math', 'serif', 'arabic', 'hebrew', 'thai', 'devanagari', 'cjk']
+ORDER = ['symbols2', 'symbols', 'ui', 'sans', 'mono', 'math', 'serif', 'arabic', 'hebrew', 'thai', 'devanagari', 'music',
+         'armenian', 'coptic', 'glagolitic', 'tifinagh', 'ethiopic', 'linearb', 'cjk']
 FIRST = [('serif', re.compile('Times|Georgia|Charter|NewYork|Songti|Mincho|MinPro|Myungjo|Baskerville|Caslon|Athelas|Rockwell')),
          ('mono', re.compile('Menlo|Monaco|Courier|Mono'))]
 _donors = {}
@@ -180,7 +185,7 @@ def complete(out):
             path = os.path.join(top, file)
             if os.path.islink(path) or file.startswith('LastResort') or not file.endswith(('.ttf', '.ttc')):
                 continue
-            fonts = TTCollection(path).fonts if file.endswith('.ttc') else [TTFont(path, recalcTimestamp=False)]
+            fonts = TTCollection(path, recalcTimestamp=False).fonts if file.endswith('.ttc') else [TTFont(path, recalcTimestamp=False)]
             changed = 0
             for f in fonts:
                 have |= ps_names(f)
