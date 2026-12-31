@@ -86,9 +86,9 @@ int main(int argc, char **argv)
                     CFStringRef s = CFStringCreateWithCharacters(NULL, u, n);
                     CTFontRef f = CTFontCreateForString(from, s, CFRangeMake(0, n));
                     CFStringRef ps = CTFontCopyPostScriptName(f);
-                    CFURLRef u = CTFontCopyAttribute(f, kCTFontURLAttribute);
-                    printf("scan\t%04X\t%s\t%s\n", (unsigned)c, S(ps), file_of(u));
-                    if (u) CFRelease(u);
+                    CFURLRef url = CTFontCopyAttribute(f, kCTFontURLAttribute);
+                    printf("scan\t%04X\t%s\t%s\n", (unsigned)c, S(ps), file_of(url));
+                    if (url) CFRelease(url);
                     CFRelease(ps); CFRelease(f); CFRelease(s);
                 }
             if (name) { CFRelease(from); CFRelease(name); }
