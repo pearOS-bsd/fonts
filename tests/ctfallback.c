@@ -73,7 +73,7 @@ int main(int argc, char **argv)
             if (j == 0 || i < 11)                                        /* the language only matters for the CJK rows */
                 one(base, LANG[j], TEXT[i][0], TEXT[i][1]);
     if (argc > 1 && !strcmp(argv[1], "-s")) {                          /* scan: which font each symbol code point falls back to */
-        static const UInt32 R[][2] = { { 0x2000, 0x2BFF }, { 0x1D100, 0x1D1FF }, { 0x1F000, 0x1F2FF } };
+        static const UInt32 R[][2] = { { 0x00A0, 0x058F }, { 0x1D00, 0x2FFF }, { 0x3200, 0x33FF }, { 0x4DC0, 0x4DFF }, { 0xA700, 0xA7FF }, { 0xFB00, 0xFFFD }, { 0x10100, 0x101FF }, { 0x1D000, 0x1D7FF }, { 0x1EE00, 0x1EEFF }, { 0x1F000, 0x1FBFF } };
         static const char *BASE[] = { NULL, "Helvetica", "Menlo-Regular", "TimesNewRomanPSMT" };   /* NULL: the system font; the fallback depends on the font asked for */
         for (size_t b = 0; b < sizeof BASE / sizeof *BASE; b++) {
             CFStringRef name = BASE[b] ? C(BASE[b]) : NULL;
