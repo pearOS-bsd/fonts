@@ -95,7 +95,7 @@ def names(f, family, ps):
     B.apply_names(f, {1: family, 2: style, 3: '%s;pearOS-%s' % (ps, B.VERSION), 4: family if style == 'Regular' else family + ' ' + style, 6: ps, 16: family, 17: style}, note)
 
 
-def variable(path, family, metrics, prefix, wanted, symbols=()):
+def variable(path, family, metrics, prefix, wanted):
     """one variable face: default instance at Regular, named instances = Apple's PostScript names"""
     f = TTFont(path, recalcTimestamp=False)
     axes = {a.axisTag: a for a in f['fvar'].axes}
@@ -130,7 +130,6 @@ def variable(path, family, metrics, prefix, wanted, symbols=()):
         inst.postscriptNameID = nm.addName(ps, platforms=((3, 1, 0x409),), minNameID=255)
         fvar.instances.append(inst)
     fruit.add_fruits(f)
-    fill.fill(f, symbols)
     B.apply_metrics(f, metrics)
     return f
 
@@ -139,13 +138,12 @@ def main(out):
     want = faces()
     built = os.path.join(out, '.built')
     build_bucharest.build(built, {'ui', 'mono', 'serif'})
-    cover = fill.cover()
     for name, (family, sources, metrics, prefixes) in VARIABLE.items():
         src = sources[1 if 'Italic' in name else 0]
         got = [ps for ps in want[name] if ps.startswith(prefixes)]
         if not got:
             sys.exit('no face for %s in apple-faces.tsv' % name)
-        f = variable(src, family, metrics, prefixes[0], got, cover.get(prefixes[0] + 'Regular', ()))
+        f = variable(src, family, metrics, prefixes[0], got)
         dst = os.path.join(out, name)
         if name.endswith('.ttc'):
             c = TTCollection(); c.fonts = [f]; c.save(dst)
@@ -160,8 +158,6 @@ def main(out):
         for ps in want[name]:
             f = TTFont(os.path.join(built, table[ps]), recalcTimestamp=False)
             names(f, family, ps)
-            # the bold and italic faces of a family are asked for the same symbols as the regular one
-            fill.fill(f, cover.get('Menlo-Regular' if ps.startswith('Menlo-') else ps.split('-')[0], ()))
             B.apply_metrics(f, metrics)
             fonts.append(f)
         dst = os.path.join(out, name)
@@ -178,7 +174,8 @@ def main(out):
     shutil.rmtree(built)
     build_wide.build(want, out)
     build_wide.links(out)
-    print('compatibility set: %d files in %s' % (len(VARIABLE) + len(STATIC) + 1 + len(build_wide.FILES), out))
+    added = fill.complete(out)
+    print('compatibility set: %d files in %s' % (len(VARIABLE) + len(STATIC) + 1 + len(build_wide.FILES) + added, out))
 
 
 if __name__ == '__main__':

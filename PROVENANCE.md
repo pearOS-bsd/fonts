@@ -16,6 +16,7 @@ Reserved Font Names were read from the copyright lines of each `OFL.txt` and of 
 | (PingFang, Hiragino, SD Gothic names) Bucharest CJK | Noto Sans CJK, variable OTC (notofonts/noto-cjk, tag Sans2.004) | 2.004 | none in the licence file (the Source Han origin reserves **Source**: not used) | Noto is a trademark of Google |
 | (Apple Color Emoji) Bucharest Emoji | Noto Color Emoji (googlefonts/noto-emoji, tag v2026-09-24-unicode18_0, `2D/fonts`) | Unicode 18.0 | none | Noto is a trademark of Google |
 | (Apple Symbols, Apple Braille) Bucharest Symbols, Braille | Noto Sans Symbols and Symbols 2 (notofonts/notofonts.github.io, commit e0ddd89f) | from the commit | none | Noto is a trademark of Google |
+| (characters filled in, `scripts/fill.py`) | Noto Music, Noto Sans Armenian, Coptic, Glagolitic, Tifinagh, Ethiopic, Linear B (notofonts/notofonts.github.io, commit e0ddd89f) | from the commit | none | Noto is a trademark of Google |
 | (STIXTwoMath.otf, unchanged) | STIX Two Math (stipub/stixfonts, tag v2.13b171) | 2.13 | "TM Math" | "STIX Fonts" is a trademark of the IEEE |
 
 ## artwork/

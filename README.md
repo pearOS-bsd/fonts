@@ -14,6 +14,8 @@ This repository holds the fonts that replace them: open fonts under the SIL Open
 
 CJK, emoji, symbols and mathematics come from Noto Sans CJK, Noto Color Emoji, Noto Sans Symbols and STIX Two Math, only under Apple's file and PostScript names (`scripts/build_wide.py`).
 They add about 45 MB to an image (CJK 33 MB, stored once; emoji 11 MB).
+Every font of the set also gets the characters macOS takes from its name, and names without a file get a small one (`scripts/fill.py`, `apple-cover.tsv`; what is
+still a box: `CHANGES.md`).
 
 ## Use
 ```sh

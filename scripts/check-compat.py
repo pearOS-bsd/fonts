@@ -14,6 +14,30 @@ def load(path):
     return TTCollection(path).fonts if path.endswith('.ttc') else [TTFont(path)]
 
 
+def coverage(out):
+    """every character of apple-cover.tsv that a donor has is in the font the name stands for, where that font can take glyphs"""
+    fill = build_compat.fill
+    table, faces, bad, lacking = fill.cover(), {}, 0, 0
+    for top, _, files in os.walk(out):
+        for file in files:
+            if file.endswith(('.ttf', '.ttc', '.otf')) and not file.startswith('LastResort'):
+                for f in load(os.path.join(top, file)):
+                    for ps in fill.ps_names(f):
+                        faces[ps] = f
+    for ps, (file, codes) in sorted(table.items()):
+        f = faces.get(ps)
+        if f is None or 'glyf' not in f or 'sbix' in f or f['maxp'].numGlyphs >= 0xF000:
+            continue
+        cmap = f.getBestCmap()
+        miss = [c for c in codes if c not in cmap and fill.has_donor(c)]
+        if miss:
+            print('FAIL', ps, 'lacks', ' '.join('%04X' % c for c in miss[:8]))
+            bad += 1
+        lacking += sum(1 for c in codes if c not in cmap)
+    print('coverage: %d names, %d characters no upstream font has' % (len(table), lacking))
+    return bad
+
+
 def main(out):
     want, bad, n = build_compat.faces(), 0, 0
     wide = build_compat.build_wide
@@ -50,6 +74,7 @@ def main(out):
         n += len(expected)
         if errs:
             print('FAIL', name, '; '.join(errs[:4])); bad += 1
+    bad += coverage(out)
     print('%d files, %d names, %d failed' % (len(covered), n, bad))
     sys.exit(1 if bad or not n else 0)
 

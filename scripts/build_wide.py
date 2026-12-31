@@ -15,7 +15,6 @@ from fontTools.ttLib.tables.sbixStrike import Strike
 from fontTools import subset
 from fontTools.merge import Merger
 import bucharest as B
-import fill
 
 U = lambda *p: os.path.join(B.UPSTREAM, *p)
 
@@ -149,7 +148,6 @@ def build_symbols(out):
     f.recalcTimestamp = False
     f['head'].created = f['head'].modified = TTFont(a)['head'].modified
     names(f, 'Bucharest Symbols', 'AppleSymbols', NOTE)
-    fill.fill(f, fill.cover().get('AppleSymbols', ()))
     f.save(os.path.join(out, SYMBOLS))
     f = TTFont(b, recalcTimestamp=False)
     opts = subset.Options(notdef_outline=True, recalc_timestamp=False)
@@ -163,7 +161,6 @@ def build_symbols(out):
     s.populate(unicodes=range(0x2700, 0x27C0))              # the Dingbats block
     s.subset(f)
     names(f, 'Bucharest Dingbats', 'ZapfDingbatsITC', NOTE)
-    fill.fill(f, fill.cover().get('ZapfDingbatsITC', ()))
     f.save(os.path.join(out, DINGBATS))
 
 

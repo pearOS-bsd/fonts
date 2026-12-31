@@ -31,6 +31,18 @@ none of the upstream fonts, by no font of macOS (checked on every CI run, `tests
 * Symbols: Noto Sans Symbols and Symbols 2 merged (fontTools merger); Braille is the subset U+2800-U+28FF of Symbols 2.
 * No pear and apple glyphs in these fonts (the CJK fonts already have 65535 glyphs).
 
+## Characters macOS takes from a name (`scripts/fill.py`)
+CoreText chooses the fallback font by name, from the Mac's static data.  `apple-cover.tsv` records, for the punctuation, symbol, letter and emoji blocks scanned
+(`tests/ctfallback.c -s`), which name and file the Mac answers for each code point.  After the set is built, every TrueType face of it gets the code points its name is
+asked for and it lacks, copied from the upstream fonts (serif names from Source Serif first, monospace names from JetBrains Mono first).  Outlines are scaled to the
+units of the font; they do not change with the weight; no kerning, mark positioning or shaping tables come with them.  A name whose file the set does not have (Songti,
+Hiragino Mincho, Geeza Pro, ...) gets a small font at that path, family "Bucharest Fallback", with only those characters.
+Donors added for this: Noto Music and Noto Sans Armenian, Coptic, Glagolitic, Tifinagh, Ethiopic, Linear B.
+Still a box:
+* about 1,060 symbols asked of the Japanese, Chinese and Korean names (box drawing, circled and squared characters, arrows): those names share the CJK collection,
+  which already holds 65,535 glyphs, the limit of the format;
+* U+27CA and U+2B0E-U+2B11: no upstream font has them.
+
 ## Compatibility set (`scripts/build-compat.py`)
 The same fonts again, at the file names and under the PostScript names of Apple's system fonts, because Apple's font registry asks for exactly those.
 * PostScript name (id 6) is Apple's identifier; family, full name, copyright and licence stay ours and the upstream's.
