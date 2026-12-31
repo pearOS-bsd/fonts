@@ -29,7 +29,7 @@ dyld shared cache) maps a name to `path#PostScript name`.  A font at that path i
 
 The fallback names were read on macOS 26 with `tests/ctfallback.c` (CI job `probe`); the face names of each file with `tools/mac-faces.sh`.
 
-Not provided (they show the Last Resort boxes without the Mac's fonts): the serif and rounded CJK families (Songti, Mincho, STHeiti, Hiragino Maru Gothic), the Apple Watch faces, the
+Not provided (they show the Last Resort boxes without the Mac's fonts): the serif and rounded CJK families (Songti, Mincho, STHeiti, Hiragino Maru Gothic; the files made by `scripts/fill.py` at Songti and Mincho paths hold only symbols), the Apple Watch faces, the
 other Indic scripts, Georgian, Armenian and the rest of the Mac's 180 families.
 
 The Bucharest family under its own names ("Bucharest UI", ...) is installed in `/Library/Fonts`.  With the static registry and no `fontd`, Apple's CoreText does not list or find
